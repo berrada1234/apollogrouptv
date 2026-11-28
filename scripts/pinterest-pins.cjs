@@ -166,7 +166,8 @@ const csvCell = (s) => `"${String(s).replace(/"/g, '""')}"`;
     rows.push([title, `${SITE}/pins/${file}`, BOARDS[p.cluster] || BOARDS.brand, "", desc, link, when, kws]);
     list.push({ when, title, file, board: BOARDS[p.cluster], url: p.url, format: f });
   }
-  const csv = "﻿" + rows.map((r) => r.map(csvCell).join(",")).join("\r\n");
+  // No byte-order mark: Pinterest reads the first header as "Title" only without it.
+  const csv = rows.map((r) => r.map(csvCell).join(",")).join("\r\n") + "\r\n";
   const outCsv = path.join(ROOT, "seo-strategy", `pinterest-week-${WEEK}.csv`);
   fs.mkdirSync(path.dirname(outCsv), { recursive: true });
   fs.writeFileSync(outCsv, csv);
