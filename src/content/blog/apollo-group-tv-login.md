@@ -15,6 +15,8 @@ Most sign-in problems with Apollo Group TV come from one mix-up: there are two d
 
 This guide shows where each login is used, how to sign in step by step, and how to fix the problems people hit most.
 
+**Prefer video?** Watch our 4-minute walkthrough on YouTube: [Apollo Group TV Not Working on Firestick? 7 Easy Fixes](https://youtu.be/JP7FoZwANJc).
+
 ## The two Apollo Group TV logins
 
 ![Two cards side by side: the account login (email and password) used on the website and the Apollo TV app, and the player login (server URL, username and password) used in third-party IPTV players](/images/blog/apollo-group-tv-login/apollo-group-tv-two-logins.webp 1600x900 "Your account login opens the website and the Apollo TV app. The player login is only for third-party player apps.")

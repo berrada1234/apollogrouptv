@@ -17,6 +17,8 @@ The sections below show how to check your version, install a newer one over the 
 
 If you haven't installed the app yet, start with our [Fire TV and Android TV setup guide](/guides/fire-tv-android-tv) and come back here later.
 
+**Prefer video?** Watch our 4-minute walkthrough on YouTube: [Apollo Group TV Not Working on Firestick? 7 Easy Fixes](https://youtu.be/JP7FoZwANJc).
+
 ## Why the Apollo TV app doesn't update through the Appstore
 
 Your Fire TV has two ways of getting apps:

@@ -15,6 +15,8 @@ A Fire TV Stick that was quick out of the box can feel sluggish a year later. Me
 
 Clearing cache is the quickest maintenance task you can do, and it's safe: you won't lose your accounts or settings. Here's what cache is, how to clear it on Fire TV, when clearing data works better, and how to free up storage so the slowdown doesn't come straight back.
 
+**Prefer video?** Watch our 4-minute walkthrough on YouTube: [Apollo Group TV Not Working on Firestick? 7 Easy Fixes](https://youtu.be/JP7FoZwANJc).
+
 ## What is cache, and why does it build up?
 
 Cache is temporary data that apps keep so they don't have to fetch the same things again. A streaming app might cache channel logos, artwork, parts of menus and recently used settings. The idea, explained well in this overview of [how caches work in computing](https://en.wikipedia.org/wiki/Cache_%28computing%29), is speed: reading something stored locally is faster than downloading it again.

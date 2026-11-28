@@ -15,6 +15,8 @@ The match is in its last minute and the picture freezes on a spinning circle. Bu
 
 This guide gives you a five-minute test to find where your buffering comes from, then the fixes that match each cause. Work through it in order: each step rules something out, so you don't waste an evening changing settings that were never the problem.
 
+**Prefer video?** Watch our 4-minute walkthrough on YouTube: [Apollo Group TV Not Working on Firestick? 7 Easy Fixes](https://youtu.be/JP7FoZwANJc).
+
 ## What IPTV buffering actually is
 
 A streaming player never shows video the instant it arrives. It keeps a small store of upcoming video, called a buffer, and plays from that store. As long as new video arrives at least as fast as you watch it, the buffer stays full and playback is smooth. When video arrives more slowly than the player uses it, the buffer empties and the player has to stop and wait. That pause is what you see as buffering.
