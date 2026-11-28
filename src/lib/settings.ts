@@ -23,6 +23,11 @@ export const settingsSchemas = {
     youtube: url,
     telegram: url,
     tiktok: url.default(""),
+    pinterest: url.default(""),
+    linkedin: url.default(""),
+    reddit: url.default(""),
+    quora: url.default(""),
+    tumblr: url.default(""),
     // A WhatsApp channel or community link (chat buttons use the WhatsApp number in General).
     whatsapp: url.default(""),
   }),
@@ -129,7 +134,7 @@ export const defaultSettings: Settings = {
     whatsapp: "",
     address: "",
   },
-  social: { x: "", facebook: "", instagram: "", youtube: "", telegram: "", tiktok: "", whatsapp: "" },
+  social: { x: "", facebook: "", instagram: "", youtube: "", telegram: "", tiktok: "", pinterest: "", linkedin: "", reddit: "", quora: "", tumblr: "", whatsapp: "" },
   seo: {
     defaultTitle: "Apollo Group TV — Digital Entertainment Platform",
     defaultDescription:

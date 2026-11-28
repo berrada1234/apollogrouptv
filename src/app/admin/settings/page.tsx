@@ -29,6 +29,11 @@ const socialFields = [
   { key: "tiktok", label: "TikTok", placeholder: "https://tiktok.com/@yourname" },
   { key: "youtube", label: "YouTube", placeholder: "https://youtube.com/@yourchannel" },
   { key: "x", label: "X (Twitter)", placeholder: "https://x.com/yourname" },
+  { key: "pinterest", label: "Pinterest", placeholder: "https://www.pinterest.com/yourname/" },
+  { key: "linkedin", label: "LinkedIn", placeholder: "https://www.linkedin.com/company/yourpage/" },
+  { key: "reddit", label: "Reddit", placeholder: "https://www.reddit.com/user/yourname/" },
+  { key: "quora", label: "Quora", placeholder: "https://www.quora.com/profile/yourname" },
+  { key: "tumblr", label: "Tumblr", placeholder: "https://www.tumblr.com/yourname" },
   { key: "telegram", label: "Telegram", placeholder: "https://t.me/yourchannel" },
   { key: "whatsapp", label: "WhatsApp channel", placeholder: "https://whatsapp.com/channel/..." },
 ] as const;

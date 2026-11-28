@@ -17,6 +17,38 @@ const socialIcons: Record<keyof Settings["social"], { label: string; path: React
   },
   youtube: { label: "YouTube", path: <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z" /> },
   tiktok: { label: "TikTok", path: <path d="M16.6 2h-3.4v13.6a3 3 0 1 1-3-3c.3 0 .6 0 .9.1V9.2a6.4 6.4 0 1 0 5.5 6.4V8.7a8 8 0 0 0 4.7 1.5V6.8a4.7 4.7 0 0 1-4.7-4.8Z" /> },
+  pinterest: {
+    label: "Pinterest",
+    path: (
+      <path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.5 2.1-4.5 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2Z" />
+    ),
+  },
+  linkedin: {
+    label: "LinkedIn",
+    path: (
+      <path
+        fillRule="evenodd"
+        d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2ZM8 19H5V9.5h3V19ZM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5ZM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.7 1.1-1.7 2.4V19h-3V9.5h2.9v1.3c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.4 2 3.4 4.7V19Z"
+      />
+    ),
+  },
+  reddit: {
+    label: "Reddit",
+    path: (
+      <path
+        fillRule="evenodd"
+        d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.8-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.3a10.8 10.8 0 0 0-5.9 1.8 2.2 2.2 0 1 0-2.4 3.6v.7c0 3.6 4.2 6.5 9.3 6.5s9.3-2.9 9.3-6.5v-.7a2.2 2.2 0 0 0 1.1-2ZM9.1 15.2a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2Zm7.3 2.6c-1.1.8-2.6 1.2-4.4 1.2s-3.3-.4-4.4-1.2a.5.5 0 0 1 .6-.8c.9.6 2.2 1 3.8 1s2.9-.4 3.8-1a.5.5 0 0 1 .6.8Zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2Z"
+      />
+    ),
+  },
+  quora: {
+    label: "Quora",
+    path: <path fillRule="evenodd" d="M12 2a10 10 0 1 0 4.3 19l1.6 2.6 2.1-1.3-1.7-2.7A10 10 0 0 0 12 2Zm3.5 15.7-1.6-2.6-2.1 1.3 1.5 2.4a6.8 6.8 0 1 1 2.2-1.1Z" />,
+  },
+  tumblr: {
+    label: "Tumblr",
+    path: <path d="M14.6 22c-3 0-5.2-1.5-5.2-5.2v-5.9H6.6V7.7c3-.8 4.3-3.4 4.4-5.7h3.1v5.2h3.7v3.7h-3.7v5.2c0 1.6.8 2.1 2 2.1h1.8V22h-3.3Z" />,
+  },
   whatsapp: {
     label: "WhatsApp",
     path: (
@@ -105,13 +137,13 @@ export async function SiteFooter() {
             </Link>
 
             {socials.length > 0 && (
-              <ul className="mt-6 flex gap-2" aria-label="Social media">
+              <ul className="mt-6 flex flex-wrap gap-2" aria-label="Social media">
                 {socials.map((k) => (
                   <li key={k}>
                     <a
                       href={social[k]}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="me noopener noreferrer"
                       aria-label={`${siteConfig.name} on ${socialIcons[k].label}`}
                       className="grid h-10 w-10 place-items-center rounded-full border border-border-strong bg-white/[0.03] text-muted transition-[color,border-color,transform] duration-200 hover:-translate-y-0.5 hover:border-accent/50 hover:text-text"
                     >

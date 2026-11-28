@@ -228,6 +228,7 @@ export default async function HomePage({ params }: PageProps<"/home/[variant]">)
     { k: "Not included", v: "Netflix and other streaming services. Their accounts and apps are separate." },
   ];
 
+  const sameAs = Object.values(settings.social).filter((u) => u && !/t\.me\/\+|t\.me\/joinchat|chat\.whatsapp\.com/.test(u));
   const orgJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -238,7 +239,8 @@ export default async function HomePage({ params }: PageProps<"/home/[variant]">)
     description: siteConfig.description,
     knowsAbout: ["IPTV", "Internet television"],
     // Only profiles the owner has entered in Admin → Settings → Social; never invented.
-    ...(Object.values(settings.social).some(Boolean) ? { sameAs: Object.values(settings.social).filter(Boolean) } : {}),
+    // Private invite links (Telegram "+", WhatsApp chat) aren't public profiles, so they stay in the footer only.
+    ...(sameAs.length ? { sameAs } : {}),
     logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
     image: LOGO_URL,
     ...(settings.legal.entityAddress
