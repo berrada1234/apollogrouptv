@@ -121,7 +121,7 @@ Status codes come in families. The first digit tells you who is likely responsib
 |---|---|---|
 | 400 Bad Request | The request was malformed, often from a typo in a URL | Re-copy the playlist link or server address |
 | 401 Unauthorized | The login wasn't accepted | Re-enter the username and password from My Account |
-| 403 Forbidden | The server refused access, often because the subscription isn't active or the login isn't allowed on this request | Check My Account; make sure details are current |
+| 403 Forbidden | The server refused access, often because the subscription isn't active or the login isn't allowed on this request | Check My Account; see our [status code 403 guide](/blog/apollo-group-tv-status-code-403) |
 | 404 Not Found | The requested channel or file doesn't exist at that address | Follow the steps above |
 | 429 Too Many Requests | The device asked too many times in a short period | Wait a few minutes before trying again; avoid rapid channel flicking |
 
@@ -195,7 +195,7 @@ That means the link itself is fine and the player's saved settings are the probl
 
 ### What's the difference between 404 and 403?
 
-404 means "not found": nothing exists at that address. 403 means "forbidden": something exists, but access was refused, often because the subscription isn't active or the login isn't valid for that request.
+404 means "not found": nothing exists at that address. 403 means "forbidden": something exists, but access was refused, often because the subscription isn't active or the login isn't valid for that request. Our guide to [Apollo Group TV status code 403](/blog/apollo-group-tv-status-code-403) covers the fixes.
 
 ### Is Apollo Group TV down if I see a 5xx error?
 

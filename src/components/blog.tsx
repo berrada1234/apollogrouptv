@@ -65,6 +65,12 @@ export function BlogBody({ blocks, tokens }: { blocks: Block[]; tokens: Record<s
                 <Inline text={b.text} tokens={tokens} />
               </h3>
             );
+          case "h4":
+            return (
+              <h4 key={i} id={b.id} className="scroll-mt-24 font-display text-base font-semibold text-text sm:text-lg">
+                <Inline text={b.text} tokens={tokens} />
+              </h4>
+            );
           case "p":
             return (
               <p key={i}>
@@ -148,7 +154,7 @@ export function BlogBody({ blocks, tokens }: { blocks: Block[]; tokens: Record<s
 }
 
 export function TableOfContents({ blocks }: { blocks: Block[] }) {
-  const h2s = blocks.filter((b): b is Extract<Block, { type: "h2" | "h3" }> => b.type === "h2");
+  const h2s = blocks.filter((b): b is Extract<Block, { type: "h2" | "h3" | "h4" }> => b.type === "h2");
   return (
     <nav aria-label="Table of contents" className="rounded-[16px] border border-border bg-card p-5">
       <p className="text-xs font-semibold uppercase tracking-[0.14em] text-subtle">In this article</p>

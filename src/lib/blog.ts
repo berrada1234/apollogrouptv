@@ -29,7 +29,7 @@ export type BlogMeta = {
 };
 
 export type Block =
-  | { type: "h2" | "h3"; text: string; id: string }
+  | { type: "h2" | "h3" | "h4"; text: string; id: string }
   | { type: "p"; text: string }
   | { type: "quote"; text: string }
   | { type: "code"; text: string }
@@ -88,10 +88,10 @@ export function parseBlocks(body: string): Block[] {
       blocks.push({ type: "code", text: code.join("\n") });
       continue;
     }
-    const h = /^(#{2,3})\s+(.*)$/.exec(line);
+    const h = /^(#{2,4})\s+(.*)$/.exec(line);
     if (h) {
       const text = h[2].trim();
-      blocks.push({ type: h[1].length === 2 ? "h2" : "h3", text, id: headingId(text) });
+      blocks.push({ type: (["h2", "h3", "h4"] as const)[h[1].length - 2], text, id: headingId(text) });
       i++;
       continue;
     }
@@ -122,7 +122,7 @@ export function parseBlocks(body: string): Block[] {
       continue;
     }
     const para: string[] = [];
-    while (i < lines.length && lines[i].trim() && !/^(#{2,3}\s|```|\||>|-\s|\d+\.\s|!\[)/.test(lines[i])) para.push(lines[i++].trim());
+    while (i < lines.length && lines[i].trim() && !/^(#{2,4}\s|```|\||>|-\s|\d+\.\s|!\[)/.test(lines[i])) para.push(lines[i++].trim());
     blocks.push({ type: "p", text: para.join(" ") });
   }
   return blocks;
