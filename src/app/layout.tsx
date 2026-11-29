@@ -18,7 +18,11 @@ export const metadata: Metadata = {
     url: "/",
   },
   twitter: { card: "summary_large_image" },
-  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
+  // Pinterest domain claim (public token, it's meant to be in the page) and Google Search Console when its env var is set.
+  verification: {
+    ...(process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : {}),
+    other: { "p:domain_verify": "9bb02ea82f890261ee4ac5ea8ff8d2b8" },
+  },
 };
 
 export const viewport: Viewport = {
