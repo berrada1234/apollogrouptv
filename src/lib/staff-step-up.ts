@@ -1,22 +1,22 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 
 /**
- * Staff step-up check: the admin area asks for a fresh authenticator code on every visit, on top of the
- * code asked at sign-in. A passed check is a signed cookie bound to the session; it lapses after
- * STAFF_IDLE_MINUTES without an admin page load (proxy.ts renews it on each one) or when the browser closes.
- * No database reads, so proxy.ts can renew it too.
+ * Staff step-up check: the admin area asks for an authenticator code on top of the code asked at sign-in.
+ * A passed check is a signed cookie bound to the session; it lasts STAFF_VALID_HOURS from the moment the
+ * code was entered, then the code is asked again. Signing out ends it too, since it is bound to the session.
  */
 export const STAFF_COOKIE = "agtv_staff_ok";
-export const STAFF_IDLE_MINUTES = 15;
+export const STAFF_VALID_HOURS = 16;
 
-const idleMs = STAFF_IDLE_MINUTES * 60 * 1000;
+const validMs = STAFF_VALID_HOURS * 60 * 60 * 1000;
 
 export const staffCookieOptions = {
   httpOnly: true,
   secure: process.env.NODE_ENV === "production",
   sameSite: "lax" as const,
   path: "/",
-  // No maxAge: a browser-session cookie, gone when the browser closes.
+  // Survives a browser restart; the signed timestamp still ends it after STAFF_VALID_HOURS.
+  maxAge: STAFF_VALID_HOURS * 60 * 60,
 };
 
 function sign(payload: string) {
@@ -32,7 +32,7 @@ export function makeStaffToken(sessionId: string, now = Date.now()) {
   return `${payload}.${sig}`;
 }
 
-/** The session the check was passed for, or null when the cookie is missing, forged or idle too long. */
+/** The session the check was passed for, or null when the cookie is missing, forged or older than STAFF_VALID_HOURS. */
 export function readStaffToken(value: string | undefined | null, now = Date.now()) {
   if (!value) return null;
   const parts = value.split(".");
@@ -42,6 +42,6 @@ export function readStaffToken(value: string | undefined | null, now = Date.now(
   if (!expected || sig.length !== expected.length) return null;
   if (!timingSafeEqual(Buffer.from(sig), Buffer.from(expected))) return null;
   const at = Number(ts);
-  if (!Number.isFinite(at) || at > now + 60_000 || now - at > idleMs) return null;
+  if (!Number.isFinite(at) || at > now + 60_000 || now - at > validMs) return null;
   return { sessionId, at };
 }
