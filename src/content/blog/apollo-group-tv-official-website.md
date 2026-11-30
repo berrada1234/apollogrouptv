@@ -65,7 +65,7 @@ On our site, payment details only appear inside your own payment window, tied to
 
 ### Offers that don't add up
 
-Lifetime access for the price of a month, unlimited connections for one payment, or prices far below everyone else's. If an offer seems too good, it usually is.
+Lifetime access for the price of a month, unlimited connections for one payment, or prices far below everyone else's. If an offer seems too good, it usually is. We don't sell a lifetime plan at all, as our article on the [Apollo Group TV lifetime subscription](/blog/apollo-group-tv-lifetime-subscription) explains.
 
 ### Contact only through messaging apps
 

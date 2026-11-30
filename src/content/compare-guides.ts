@@ -200,7 +200,7 @@ Trust comes first: a provider that publishes its policies, respects content lice
 
 ### Are lifetime IPTV plans worth it?
 
-They're risky. Streaming has ongoing costs, so a one-off payment for "lifetime" access often ends with the service disappearing. A fixed-length plan you can renew is safer.
+They're risky. Streaming has ongoing costs, so a one-off payment for "lifetime" access often ends with the service disappearing. A fixed-length plan you can renew is safer. Our guide to the [Apollo Group TV lifetime subscription](/blog/apollo-group-tv-lifetime-subscription) explains what to buy instead.
 
 ### How do I know if an IPTV website is the official one?
 
