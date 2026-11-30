@@ -87,7 +87,11 @@ export function PaymentMethodForm({
       <Field
         label="Wallet Address or Payment Account"
         htmlFor="pm-account"
-        hint="Manual methods: the account customers pay ($cashtag, Venmo username, Zelle email or phone). Shown only inside a customer's payment window. Bitcoin methods ignore this and use the wallet in Crypto settings."
+        hint={
+          method?.kind === "BITCOIN"
+            ? "Not used for Bitcoin. To change the Bitcoin address customers pay, edit Bitcoin Wallet Address under Crypto wallet on the Payment Methods page."
+            : "Manual methods: the account customers pay ($cashtag, Venmo username, Zelle email or phone). Shown only inside a customer's payment window. Bitcoin methods ignore this and use the wallet in Crypto settings."
+        }
       >
         <Input
           id="pm-account"

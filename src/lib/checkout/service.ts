@@ -256,7 +256,13 @@ export async function startPayment(
     },
     orderBy: { createdAt: "desc" },
   });
-  if (reusable) return reusable;
+  // A Bitcoin window opened before the wallet changed still shows the old address: open a new one instead.
+  if (
+    reusable &&
+    (reusable.kind !== "BITCOIN" ||
+      reusable.address === settings.crypto.btcAddress)
+  )
+    return reusable;
 
   let data: Prisma.PaymentRequestUncheckedCreateInput;
   if (method.kind === "BITCOIN") {
