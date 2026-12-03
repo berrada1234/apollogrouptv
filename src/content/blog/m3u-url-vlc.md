@@ -93,7 +93,7 @@ Menu names on Android change between VLC versions. If you can't find **New strea
 4. Paste your M3U URL and tap **Open Network Stream** again.
 5. The playlist opens. Tap a channel to watch.
 
-On iPhone, iPad and Apple TV, Apollo Group TV customers usually get a better everyday experience in a dedicated IPTV player. Our [iPhone and iPad guide](/guides/iphone-ipad) and [Apple TV guide](/guides/apple-tv) explain the recommended setup. VLC remains a handy way to test your playlist.
+On iPhone, iPad and Apple TV, [Apollo Group TV](/) customers usually get a better everyday experience in a dedicated IPTV player. Our [iPhone and iPad guide](/guides/iphone-ipad) and [Apple TV guide](/guides/apple-tv) explain the recommended setup. VLC remains a handy way to test your playlist.
 
 ## Save the playlist for quick access
 

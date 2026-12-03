@@ -86,7 +86,7 @@ export default async function PaymentMethodsPage() {
           <Link href="/payment-guides" className="text-accent hover:text-light-blue">
             payment guides
           </Link>{" "}
-          walk you through each method step by step. Only pay through your Apollo Group TV account. Refunds follow our{" "}
+          walk you through each method step by step. Only pay through your <Link href="/" className="text-accent hover:text-light-blue">Apollo Group TV</Link> account. Refunds follow our{" "}
           <Link
             href="/refund-policy"
             className="text-accent hover:text-light-blue"

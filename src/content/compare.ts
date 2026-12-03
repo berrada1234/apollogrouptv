@@ -97,7 +97,7 @@ export const rivals: Rival[] = [
     story: [
       "Sling's starting price is what brings most people in. Then come the choices: Orange or Blue, whether one screen is enough, which add-on packs you need.",
       "Sling Orange is $45.99 a month and lets you watch on one screen at a time. Blue is the same price with three screens but a different channel set, and both together cost $60.99. Over a year, Orange alone is $551.88.",
-      "[Apollo Group TV plans](/plans) keep it to one decision: how long you want access. Every pack has the same live channels and on-demand library, you pay once, and it doesn't renew.",
+      "[Apollo Group TV](/) keeps it to one decision: how long you want access. Every pack has the same live channels and on-demand library, you pay once, and it doesn't renew. The [plans page](/plans) lists each pack.",
     ],
     theyWin: [
       "Cloud DVR is included, with 50 hours on the base plans.",
@@ -181,7 +181,7 @@ export const rivals: Rival[] = [
     story: [
       "DIRECTV's streaming service is where many people land when they give up the satellite dish: familiar channels, a familiar brand, nothing on the roof.",
       "The price is familiar too. The Entertainment package is $89.99 a month at the regular price, and the first number you see is usually a one-month offer. Required fees come on top, and regional sports networks need a higher package. Twelve months of Entertainment is $1,079.88 before taxes and fees.",
-      "[Apollo Group TV plans](/plans) have one price per pack, paid once, with no introductory rate that rises later and nothing renewing on its own.",
+      "[Apollo Group TV](/) has one price per pack, paid once, with no introductory rate that rises later and nothing renewing on its own. Every pack is on the [plans page](/plans).",
     ],
     theyWin: [
       "Local channels in many markets and regional sports on higher packages.",

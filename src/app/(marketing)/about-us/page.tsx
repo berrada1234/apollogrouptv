@@ -114,7 +114,7 @@ export default async function AboutPage() {
           <div className={cn(leadClass, "space-y-4 lg:col-span-7")}>
             <p>
               We provide live channels and an on-demand library through the
-              Apollo TV app, on TVs, streaming sticks, phones and computers.
+              <Link href="/" className="text-accent hover:text-light-blue">Apollo TV</Link> app, on TVs, streaming sticks, phones and computers.
               Instead of a cable contract, customers buy a pack for a fixed
               period, from three months to two years, and pay once.
             </p>

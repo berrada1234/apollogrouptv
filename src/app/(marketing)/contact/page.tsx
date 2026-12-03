@@ -124,7 +124,7 @@ export default async function ContactPage() {
               <ShieldAlert className="h-6 w-6 text-accent" aria-hidden />
               <h2 className="mt-3 font-semibold text-text">Stay safe</h2>
               <p className="mt-1.5 text-sm leading-relaxed text-muted">
-                We will never ask for your password. Messages claiming to be from Apollo Group TV
+                We will never ask for your password. Messages claiming to be from <Link href="/" className="text-accent hover:text-light-blue">Apollo Group TV</Link>
                 {settings.legal.officialDomain ? ` that don't come from ${settings.legal.officialDomain}` : ""} should be treated with caution.
               </p>
             </div>

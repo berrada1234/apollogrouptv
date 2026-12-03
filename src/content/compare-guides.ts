@@ -190,7 +190,7 @@ Send a question before you buy. How quickly does someone reply, and is the answe
 
 ## How Apollo Group TV answers the checklist
 
-We built Apollo Group TV to pass these checks: published policies and a [copyright process](/dmca), one-time packs that never renew on their own, a guide for every [supported device](/app), written support in your dashboard, payment only through your own invoice, and a [Refund Policy](/refund-policy) you can read before buying. There's no free trial and no recording feature, and we say so. [Why Apollo Group TV](/why-apollo-group-tv) sets out the full case, and the [comparison pages](/compare) show how we stack up against the big live TV services.
+We built [Apollo Group TV](/) to pass these checks: published policies and a [copyright process](/dmca), one-time packs that never renew on their own, a guide for every [supported device](/app), written support in your dashboard, payment only through your own invoice, and a [Refund Policy](/refund-policy) you can read before buying. There's no free trial and no recording feature, and we say so. [Why Apollo Group TV](/why-apollo-group-tv) sets out the full case, and the [comparison pages](/compare) show how we stack up against the big live TV services.
 
 ## Frequently asked questions
 

@@ -37,7 +37,7 @@ export const channelsCopy = {
     h2: "Why This Page Describes Categories Instead of Channel Names",
     paragraphs: [
       "Channel names and logos are trademarks of their respective owners, and the channels available in any lineup change as rights agreements change. Publishing a fixed list of names would quickly go out of date and could suggest an affiliation that doesn't exist.",
-      "So this page describes what each category covers. Customers see the current lineup in the Apollo TV app. If one specific channel is the reason you're signing up, [ask us first](/contact) and we'll tell you whether it's available in your region.",
+      "So this page describes what each category covers. Customers see the current lineup in the [Apollo TV](/) app. If one specific channel is the reason you're signing up, [ask us first](/contact) and we'll tell you whether it's available in your region.",
     ],
     more: "Rights holders can reach us through our [copyright process](/dmca). We act on valid notices.",
   },

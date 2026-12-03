@@ -114,7 +114,7 @@ export default async function ProductPage() {
               description="Live channels and an on-demand library in one app, signed in with the same account you use on this website."
             />
             <p className={cn(leadClass, "mt-5")}>
-              Channels are grouped into {channelCategories.length} categories, from sports and news to kids and international TV, and where licensing allows they&apos;re
+              <Link href="/" className="text-accent hover:text-light-blue">Apollo TV</Link> channels are grouped into {channelCategories.length} categories, from sports and news to kids and international TV, and where licensing allows they&apos;re
               also sorted by region. Each channel shows its picture-quality label, and HD, Full HD or 4K depend on the broadcast, your device and your connection.
             </p>
             <div className="mt-6 flex flex-wrap gap-3 text-sm">

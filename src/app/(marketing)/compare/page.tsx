@@ -99,7 +99,7 @@ export default async function ComparePage() {
         </div>
         <Container className="mt-8 px-0 text-xs leading-5 text-subtle">
           <p>
-            Competitor prices checked {CHECKED}; each comparison lists its source. YouTube TV, Sling TV, Hulu, DIRECTV and Philo are trademarks of their owners; Apollo Group TV isn&apos;t affiliated with them. See our{" "}
+            Competitor prices checked {CHECKED}; each comparison lists its source. YouTube TV, Sling TV, Hulu, DIRECTV and Philo are trademarks of their owners; <Link href="/" className="underline-offset-2 hover:text-muted hover:underline">Apollo Group TV</Link> isn&apos;t affiliated with them. See our{" "}
             <Link href="/disclaimer" className="underline-offset-2 hover:text-muted hover:underline">
               Disclaimer
             </Link>

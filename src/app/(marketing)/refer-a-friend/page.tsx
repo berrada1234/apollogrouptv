@@ -80,7 +80,7 @@ export default async function ReferPage() {
             <div className="rounded-lg border border-border bg-card p-6 shadow-card">
               <h3 className="font-semibold text-text">Who can take part</h3>
               <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-muted marker:text-accent">
-                <li>Anyone with a verified Apollo Group TV account gets a personal referral link.</li>
+                <li>Anyone with a verified <Link href="/" className="text-accent hover:text-light-blue">Apollo Group TV</Link> account gets a personal referral link.</li>
                 <li>A referral is recorded when a new person creates an account through your link.</li>
                 <li>You can&apos;t refer yourself or an account that already exists.</li>
               </ul>

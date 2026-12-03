@@ -125,7 +125,7 @@ export const appCopy = {
   faq: {
     eyebrow: "App FAQ",
     h2: "Apollo TV App: Questions and Answers",
-    description: "Questions about how the app behaves. For billing and account topics, see the [full FAQ](/faq).",
+    description: "Questions about how the [Apollo TV](/) app behaves. For billing and account topics, see the [full FAQ](/faq).",
   },
 
   cta: {

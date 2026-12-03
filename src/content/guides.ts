@@ -30,7 +30,7 @@ export const generalGuides: Guide[] = [
     intro:
       "Everything starts with your account: it holds your plan, your billing history and your support tickets. Here's how to set it up properly the first time.",
     requirements: [
-      "An email address you can access right now",
+      "An email address you can access right now for your [Apollo Group TV](/) account",
       "A password with at least 10 characters, including upper- and lowercase letters and a number",
     ],
     steps: [
@@ -98,7 +98,7 @@ export const generalGuides: Guide[] = [
     intro:
       "Most problems have a quick fix. Work through these checks in order. Each one rules out a common cause before you need to contact us.",
     requirements: [
-      "Your account email",
+      "Your [Apollo Group TV](/) account email",
       "Access to your device and your internet router",
     ],
     steps: [

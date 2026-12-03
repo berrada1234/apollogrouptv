@@ -113,7 +113,7 @@ Yes. Any device or app playing a stream with your login uses a connection while 
 
 Your [Apollo Group TV subscription](/plans) gives you more than one way to log in, all shown in My Account: the Apollo TV app login, Xtream login details for compatible players, an M3U playlist URL, and, where provided, a MAG portal URL. Whichever you use, streams are counted against the same subscription.
 
-That means a TV using the Apollo TV app and a laptop playing your M3U playlist in VLC at the same time use two connections. If you're unsure what each login type is for, our guides to [Xtream codes login details](/blog/xtream-codes-login), [using your M3U URL in VLC](/blog/m3u-url-vlc) and [setting up a MAG box](/blog/mag-box-setup) explain them.
+That means a TV using the [Apollo TV](/) app and a laptop playing your M3U playlist in VLC at the same time use two connections. If you're unsure what each login type is for, our guides to [Xtream codes login details](/blog/xtream-codes-login), [using your M3U URL in VLC](/blog/m3u-url-vlc) and [setting up a MAG box](/blog/mag-box-setup) explain them.
 
 ## How connections are counted in everyday situations
 

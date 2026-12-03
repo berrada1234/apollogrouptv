@@ -594,7 +594,7 @@ export const paymentGuides: PaymentGuide[] = [
     region: "Worldwide",
     updated: UPDATED,
     intro: [
-      "If you already have Bitcoin, paying is a single transaction. Open your wallet, scan the QR code in your Apollo payment window, confirm, and you're done. The QR code carries the address and the amount together, so most wallets fill everything in for you.",
+      "If you already have Bitcoin, paying for [Apollo Group TV](/) is a single transaction. Open your wallet, scan the QR code in your Apollo payment window, confirm, and you're done. The QR code carries the address and the amount together, so most wallets fill everything in for you.",
       "Exchanges work too, with one difference that trips people up: many exchanges take their withdrawal fee out of the amount you send. This guide shows how to handle that.",
     ],
     needs: [
@@ -825,7 +825,7 @@ export const paymentGuides: PaymentGuide[] = [
       "Paying for your [Apollo Group TV subscription](/plans) takes four stages: you choose a pack, pay your invoice, we confirm the payment, and your login appears in your account. This page explains each stage and what you'll see, so nothing on the way is a surprise.",
       "Every pack is a one-time payment for a fixed period. Nothing renews automatically, and you only ever pay through your own account.",
     ],
-    needs: ["An Apollo Group TV account ([create one free](/create-account))", "A payment method from the [payment guides](/payment-guides)"],
+    needs: ["An [Apollo Group TV](/) account ([create one free](/create-account))", "A payment method from the [payment guides](/payment-guides)"],
     flow: ["Choose a pack", "Pay your invoice", "We confirm the payment", "Login appears in My Account"],
     sections: [
       {
@@ -902,7 +902,7 @@ export const paymentGuides: PaymentGuide[] = [
     region: "All customers",
     updated: UPDATED,
     intro: [
-      "Most payment problems have a quick fix, and almost none of them mean your money is lost. Find your situation below and follow the steps. If you're still stuck, open a ticket from [Support](/dashboard/support/new) with your invoice number and, for Bitcoin, the transaction ID.",
+      "Most [Apollo TV](/) payment problems have a quick fix, and almost none of them mean your money is lost. Find your situation below and follow the steps. If you're still stuck, open a ticket from [Support](/dashboard/support/new) with your invoice number and, for Bitcoin, the transaction ID.",
       "One rule first: **if you've already sent a payment, don't send it again** until you've checked the status. A second payment is harder to sort out than a late first one.",
     ],
     needs: ["Your invoice number (starts with AGT-)", "Your transaction ID or payment reference, if you've paid"],

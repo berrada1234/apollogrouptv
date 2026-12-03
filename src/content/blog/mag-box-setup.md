@@ -169,7 +169,7 @@ MAG remotes are simple, but a few habits help:
 | Connection | Ethernet port built in | Mostly Wi-Fi, adapters available |
 | Moving to another TV | Move the box | Install on the new device |
 
-If you already own a MAG box, it's a dependable way to watch. If you're buying something new, a streaming device running the Apollo TV app is usually simpler to set up; see the [Apollo TV app page](/app) for supported devices and our guide to the [best Fire TV Stick for IPTV](/blog/best-firestick-for-iptv).
+If you already own a MAG box, it's a dependable way to watch. If you're buying something new, a streaming device running the [Apollo TV](/) app is usually simpler to set up; see the [Apollo TV app page](/app) for supported devices and our guide to the [best Fire TV Stick for IPTV](/blog/best-firestick-for-iptv).
 
 ## Example scenario: a box that wouldn't authorize
 

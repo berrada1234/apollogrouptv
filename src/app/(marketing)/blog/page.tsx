@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { permanentRedirect } from "next/navigation";
 import { BlogCategoryNav } from "@/components/blog-category-nav";
 import { categoryPath } from "@/content/blog-categories";
@@ -43,6 +44,13 @@ export default async function BlogIndex({ searchParams }: PageProps<"/blog">) {
         crumbs={[{ href: "/blog", label: "Blog" }]}
       />
       <Section>
+        <p className="mb-6 max-w-3xl text-sm leading-6 text-muted">
+          Written for people who watch live TV with{" "}
+          <Link href="/" className="text-accent hover:text-light-blue">
+            Apollo TV
+          </Link>
+          , from first setup on a new device to fixing a stream that keeps buffering.
+        </p>
         <BlogCategoryNav />
         <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {posts.map((p) => (

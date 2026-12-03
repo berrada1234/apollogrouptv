@@ -46,7 +46,7 @@ export const deviceProfiles: DeviceProfile[] = [
       "A Fire TV device, or an Android TV / Google TV box, connected to the internet",
       "Your remote (or the Fire TV mobile app as a remote)",
       "The Downloader code from your dashboard under [Apps & Guides](/dashboard/apps)",
-      "Your account email and password (an active pack is needed to watch)",
+      "Your [Apollo Group TV](/) account email and password (an active pack is needed to watch)",
     ],
     finish: accountSignIn(
       "Tip: the Fire TV mobile app's keyboard is quicker than typing with the remote.",
@@ -103,7 +103,7 @@ export const deviceProfiles: DeviceProfile[] = [
       "An Android phone or tablet with a recent Android version",
       "Enough free storage for the app and its updates",
       "Wi-Fi recommended, since streaming uses a lot of mobile data",
-      "Your account login (you type it only once)",
+      "Your [Apollo TV](/) account login (you type it only once)",
     ],
     finish: accountSignIn(
       "Your login stays saved, so you won't be asked again.",
@@ -153,7 +153,7 @@ export const deviceProfiles: DeviceProfile[] = [
       "A Mac running macOS 12 or later",
       "Permission to install apps (an administrator account)",
       "The Terminal command from your dashboard under [Apps & Guides](/dashboard/apps)",
-      "Your account login and an active pack",
+      "Your [Apollo Group TV](/) login and an active pack",
     ],
     finish: accountSignIn(
       "Keep the app in your Dock for one-click access next time.",
@@ -201,7 +201,7 @@ export const deviceProfiles: DeviceProfile[] = [
     requirements: [
       "A PC running Windows 10 or Windows 11",
       "Permission to install programs on the PC",
-      "Your account login and an active pack to watch",
+      "Your [Apollo TV](/) account login and an active pack to watch",
     ],
     finish: accountSignIn(
       "Pin the app to the taskbar or Start menu so it's one click away.",
@@ -250,7 +250,7 @@ export const deviceProfiles: DeviceProfile[] = [
       "An Apple TV with access to the App Store",
       "Your player login under [My Accounts → Player login](/dashboard/profile#player-login)",
       "The server URL from your dashboard under [Apps & Guides](/dashboard/apps)",
-      "An active pack",
+      "An active pack on your [Apollo Group TV](/) account",
     ],
     finish: playerSignIn,
     troubleshooting: [
@@ -296,7 +296,7 @@ export const deviceProfiles: DeviceProfile[] = [
       "An iPhone or iPad with access to the App Store",
       "Your player login under [My Accounts → Player login](/dashboard/profile#player-login)",
       "The server URL from your dashboard under [Apps & Guides](/dashboard/apps)",
-      "An active pack",
+      "An active pack from [Apollo TV](/)",
     ],
     finish: playerSignIn,
     troubleshooting: [

@@ -127,7 +127,7 @@ IPTV has practical advantages when circumstances change:
 The way you manage your service also differs.
 
 - **With cable**, changes usually mean calling the provider, waiting on hold, or booking an engineer visit for equipment problems.
-- **With IPTV**, most things happen in your online account. With Apollo Group TV, your invoices, login details, expiry date and support tickets are all in your dashboard, and device setup is covered by step-by-step [setup guides](/guides) rather than a technician visit.
+- **With IPTV**, most things happen in your online account. With [Apollo Group TV](/), your invoices, login details, expiry date and support tickets are all in your dashboard, and device setup is covered by step-by-step [setup guides](/guides) rather than a technician visit.
 
 The trade-off is that with IPTV you're responsible for your own home setup: Wi-Fi coverage, devices and keeping apps updated. Our [Help Center](/help) brings together guides for all of these.
 

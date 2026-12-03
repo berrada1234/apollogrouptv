@@ -82,7 +82,7 @@ export default async function HelpCenterPage() {
             ))}
           </ul>
           <p className="mt-5 text-sm text-muted">
-            See every answer on the{" "}
+            New to <Link href="/" className="text-accent hover:text-light-blue">Apollo Group TV</Link>? See every answer on the{" "}
             <Link href="/faq" className="text-accent hover:text-light-blue">
               FAQ page
             </Link>

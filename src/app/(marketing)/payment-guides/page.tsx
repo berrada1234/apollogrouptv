@@ -60,7 +60,7 @@ export default function PaymentGuidesPage() {
           ))}
         </ul>
         <p className="mt-8 text-sm text-muted">
-          See every accepted method on the{" "}
+          New to paying for <Link href="/" className="text-accent hover:text-light-blue">Apollo Group TV IPTV</Link>? See every accepted method on the{" "}
           <Link href="/payment-methods" className="text-accent hover:text-light-blue">
             payment methods page
           </Link>

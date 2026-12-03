@@ -155,7 +155,7 @@ export const faqSeed: FaqSeed[] = [
     category: "Channels & Content",
     question: "How many channels are included?",
     answer:
-      "The size of the live lineup and on-demand library is shown on our [homepage](/) and reflects the current catalog, which changes as licensing changes. Every pack includes the full lineup. The [channel guide](/channels) explains how channels are organized.",
+      "The size of the live lineup and on-demand library is shown on the [Apollo Group TV](/) homepage and reflects the current catalog, which changes as licensing changes. Every pack includes the full lineup. The [channel guide](/channels) explains how channels are organized.",
   },
   {
     category: "Channels & Content",

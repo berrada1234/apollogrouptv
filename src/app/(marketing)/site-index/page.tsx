@@ -37,7 +37,7 @@ export default async function SiteIndexPage() {
       title: "Getting started",
       blurb: "What Apollo Group TV offers and how to choose.",
       links: [
-        { href: "/", label: "Home" },
+        { href: "/", label: "Apollo Group TV home" },
         { href: "/product", label: "Features" },
         { href: "/app", label: "Apps & supported devices" },
         { href: "/channels", label: "Channel categories" },

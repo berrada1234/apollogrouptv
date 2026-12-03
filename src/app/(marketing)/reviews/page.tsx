@@ -57,7 +57,7 @@ export default async function ReviewsPage({ searchParams }: PageProps<"/reviews"
             ))}
           </ul>
           <p className="mt-6 text-sm text-muted">
-            Curious before reviewing? Read <Link href="/product" className="text-accent hover:text-light-blue">how the service works</Link> or{" "}
+            Curious before reviewing? Start on the <Link href="/" className="text-accent hover:text-light-blue">Apollo Group TV</Link> homepage, read <Link href="/product" className="text-accent hover:text-light-blue">how the service works</Link> or{" "}
             <Link href="/plans" className="text-accent hover:text-light-blue">compare plans</Link>.
           </p>
         </Container>

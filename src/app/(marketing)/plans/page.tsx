@@ -218,7 +218,7 @@ export default async function PlansPage() {
               </span>
             </h1>
             <p className="rise-solid mx-auto mt-6 max-w-2xl text-base leading-7 text-muted sm:text-lg sm:leading-8" style={{ "--d": 2 } as React.CSSProperties}>
-              Every pack has the same channels, library and support. Pick how many months you want, pay once, and nothing renews by itself.
+              Every <Link href="/" className="text-accent hover:text-light-blue">Apollo Group TV</Link> pack has the same channels, library and support. Pick how many months you want, pay once, and nothing renews by itself.
             </p>
             <ul className="rise mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-muted" style={{ "--d": 3 } as React.CSSProperties}>
               {allOneTime && (
@@ -334,7 +334,7 @@ export default async function PlansPage() {
               </table>
             </div>
             <p className="mt-4 text-center text-xs text-subtle">
-              Saving compares each pack with paying the shortest pack's monthly rate for the same length of time.
+              Saving compares each pack with paying the shortest pack&apos;s monthly rate for the same length of time.
               {example && (
                 <>
                   {" "}
