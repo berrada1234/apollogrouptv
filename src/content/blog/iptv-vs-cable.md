@@ -48,7 +48,7 @@ Pull out a recent bill and add up every line, not just the headline package pric
 
 With IPTV, you pay for:
 
-- **The subscription itself.** With Apollo Group TV, every pack is a one-time payment for a fixed period with no automatic renewal. Current prices are on the [Plans page](/plans).
+- **The subscription itself.** With an [Apollo Group TV subscription](/plans), every pack is a one-time payment for a fixed period with no automatic renewal. Current prices are on the [Plans page](/plans).
 - **A streaming device per TV**, if you don't already have one. This is a one-off purchase you own, rather than a monthly rental.
 - **Your internet connection**, which you probably already pay for. Check whether your plan has enough speed and headroom for live TV.
 

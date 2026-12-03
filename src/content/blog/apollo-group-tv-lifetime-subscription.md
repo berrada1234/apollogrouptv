@@ -23,7 +23,7 @@ If you see "Apollo TV lifetime" on a website, in an ad or in a message, it isn't
 
 ## What Apollo Group TV offers instead
 
-Apollo Group TV sells **one-time packs**. You pay once for a set number of days, and nothing renews on its own. There's no monthly charge on your card and no subscription to cancel.
+[Apollo Group TV](/) sells **one-time packs**. You pay once for a set number of days, and nothing renews on its own. There's no monthly charge on your card and no subscription to cancel.
 
 | Pack | Length |
 |---|---|

@@ -84,7 +84,7 @@ Copying matters. A single wrong character in a long playlist link is enough to c
 
 ### Step 3: Refresh the channel list
 
-Most players have an option like **Reload**, **Refresh playlist** or **Update channels** in their settings. In the Apollo TV app, closing the app fully and opening it again usually reloads the list. This fixes 404s on individual channels that have moved.
+Most players have an option like **Reload**, **Refresh playlist** or **Update channels** in their settings. In the [Apollo TV](/) app, closing the app fully and opening it again usually reloads the list. This fixes 404s on individual channels that have moved.
 
 ### Step 4: Update the app
 

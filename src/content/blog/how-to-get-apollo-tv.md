@@ -11,7 +11,7 @@ excerpt: A beginner's map of the whole journey, with the checks to do first so n
 answer: To get Apollo TV, check that your device is supported and your internet can handle live TV, create an account and choose a pack, pay your invoice and wait for activation, then install the app and sign in with the details from My Account. Every pack is a one-time payment with no automatic renewal.
 ---
 
-Getting Apollo TV isn't complicated, but it does involve a few separate pieces: a device that can run the app, an internet connection that can carry live TV, an account, a pack, a payment and an installation. Done in the right order, it takes well under an hour. Done in the wrong order, you can end up paying before discovering your TV stick can't install the app.
+Getting [Apollo TV](/) isn't complicated, but it does involve a few separate pieces: a device that can run the app, an internet connection that can carry live TV, an account, a pack, a payment and an installation. Done in the right order, it takes well under an hour. Done in the wrong order, you can end up paying before discovering your TV stick can't install the app.
 
 The steps below follow the order that avoids that kind of surprise, and each one links to its detailed guide. If you just want to start, the five-step summary comes first.
 

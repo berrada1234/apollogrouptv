@@ -175,7 +175,7 @@ A clear report gets a faster answer. When you contact support, include:
 - Your **speed test result** from the TV device itself.
 - What you've **already tried** from this guide.
 
-Apollo Group TV customers can open a ticket from [your dashboard](/dashboard) or reach the team through the [contact page](/contact).
+[Apollo Group TV](/) customers can open a ticket from [your dashboard](/dashboard) or reach the team through the [contact page](/contact).
 
 ## Example: buffering that turned out to be bufferbloat
 

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Check, Minus, ThumbsUp } from "lucide-react";
 import { FaqAccordion } from "@/components/marketing/faq-list";
 import { CtaBand, PageHero } from "@/components/marketing/sections";
+import { RichText } from "@/components/rich-text";
 import { buttonClasses } from "@/components/ui/button";
 import { Container } from "@/components/ui/misc";
 import { cardClass } from "@/components/section";
@@ -65,7 +66,9 @@ export function CompareView({ rival, apollo }: { rival: Rival; apollo: ApolloCom
             <h2 className="font-hero text-2xl font-medium tracking-[-0.035em] text-text sm:text-3xl">The short version</h2>
             <div className="mt-5 space-y-4 text-base leading-7 text-muted sm:text-[17px] sm:leading-8">
               {rival.story.map((p) => (
-                <p key={p}>{p}</p>
+                <p key={p}>
+                  <RichText text={p} />
+                </p>
               ))}
             </div>
           </div>

@@ -11,7 +11,7 @@ excerpt: Lookalike sites copy popular names. Here's how to confirm you're on the
 answer: The official Apollo Group TV website is {{officialDomain}}. Packs, invoices, payments, your IPTV login details and support tickets are all handled inside your account on that site. A site that uses the Apollo name but asks you to pay outside your own invoice, or sends login details by email, isn't us.
 ---
 
-Search for any popular streaming name and you'll find more than one website using it. Some are resellers, some are unrelated services borrowing a familiar name, and some are outright scams built to take a payment and disappear. Apollo Group TV is no exception: several sites use names similar to ours.
+Search for any popular streaming name and you'll find more than one website using it. Some are resellers, some are unrelated services borrowing a familiar name, and some are outright scams built to take a payment and disappear. [Apollo Group TV](/) is no exception: several sites use names similar to ours.
 
 Below are the checks that tell the official Apollo Group TV website apart from copies, the warning signs of a fake, and what to do if you've already paid the wrong site. Most of the advice works for any online subscription.
 

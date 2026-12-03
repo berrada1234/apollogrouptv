@@ -55,7 +55,7 @@ export const rivals: Rival[] = [
     story: [
       "Most people comparing the two want to know one thing: is YouTube TV worth close to a thousand dollars a year, or is there a cheaper way to keep live TV?",
       "YouTube TV does a lot well. The app is fast, unlimited cloud DVR is included, and it runs on almost every device. The cost is the catch: $82.99 every month, billed until you cancel, which comes to $995.88 over twelve months before taxes.",
-      "Apollo Group TV works differently. You choose how long you want access, from three months to two years, and pay once. Nothing renews on its own, and the twelve-month pack costs a fraction of a year of YouTube TV.",
+      "[Apollo Group TV](/) works differently. You choose how long you want access, from three months to two years, and pay once. Nothing renews on its own, and the twelve-month pack costs a fraction of a year of YouTube TV.",
     ],
     theyWin: [
       "Unlimited cloud DVR: record shows and watch them later. Apollo Group TV doesn't advertise a recording feature.",
@@ -97,7 +97,7 @@ export const rivals: Rival[] = [
     story: [
       "Sling's starting price is what brings most people in. Then come the choices: Orange or Blue, whether one screen is enough, which add-on packs you need.",
       "Sling Orange is $45.99 a month and lets you watch on one screen at a time. Blue is the same price with three screens but a different channel set, and both together cost $60.99. Over a year, Orange alone is $551.88.",
-      "Apollo Group TV keeps it to one decision: how long you want access. Every pack has the same live channels and on-demand library, you pay once, and it doesn't renew.",
+      "[Apollo Group TV plans](/plans) keep it to one decision: how long you want access. Every pack has the same live channels and on-demand library, you pay once, and it doesn't renew.",
     ],
     theyWin: [
       "Cloud DVR is included, with 50 hours on the base plans.",
@@ -139,7 +139,7 @@ export const rivals: Rival[] = [
     story: [
       "Hulu + Live TV is a big package: live channels, Hulu's on-demand catalog, Disney+ and ESPN Select in one subscription. If your household uses all of it, that's a lot of entertainment in one bill.",
       "The bill is the part to look at. For new subscribers since September 23, 2026, the plan with ads is $99.99 a month and the no-ads version $109.99. A year with ads comes to $1,199.88 before taxes.",
-      "Apollo Group TV is for people who mainly want live channels and an on-demand library at a much lower yearly cost: one payment for the length you choose, and no automatic renewal.",
+      "[Apollo Group TV](/) is for people who mainly want live channels and an on-demand library at a much lower yearly cost: one payment for the length you choose, and no automatic renewal.",
     ],
     theyWin: [
       "Disney+, the Hulu library and ESPN Select are part of the price.",
@@ -181,7 +181,7 @@ export const rivals: Rival[] = [
     story: [
       "DIRECTV's streaming service is where many people land when they give up the satellite dish: familiar channels, a familiar brand, nothing on the roof.",
       "The price is familiar too. The Entertainment package is $89.99 a month at the regular price, and the first number you see is usually a one-month offer. Required fees come on top, and regional sports networks need a higher package. Twelve months of Entertainment is $1,079.88 before taxes and fees.",
-      "Apollo Group TV has one price per pack, paid once, with no introductory rate that rises later and nothing renewing on its own.",
+      "[Apollo Group TV plans](/plans) have one price per pack, paid once, with no introductory rate that rises later and nothing renewing on its own.",
     ],
     theyWin: [
       "Local channels in many markets and regional sports on higher packages.",
@@ -222,7 +222,7 @@ export const rivals: Rival[] = [
     intro: "Philo is one of the cheapest live TV services month to month. Over a full year, and once you look at what each includes, the comparison with Apollo Group TV becomes more interesting.",
     story: [
       "Philo's appeal is simple: a low monthly price for an entertainment-focused lineup, with a free trial and generous DVR.",
-      "Philo Essential is $25 a month. The difference shows over time: twelve months of Philo Essential is $300, while Apollo Group TV's twelve-month pack is about half that.",
+      "Philo Essential is $25 a month. The difference shows over time: twelve months of Philo Essential is $300, while [Apollo Group TV](/)'s twelve-month pack is about half that.",
       "So the answer depends on how long you'll watch. For a month or two, the two cost about the same. For a year, Apollo Group TV costs less, and the pack doesn't renew on its own.",
     ],
     theyWin: [

@@ -116,7 +116,7 @@ export default async function GuidesPage() {
             <li><span className="font-semibold text-text">1. Check your pack is active</span> under Plans &amp; Billing in your dashboard.</li>
             <li><span className="font-semibold text-text">2. Restart the router and the device</span>: router first, then the device once the connection is back.</li>
             <li><span className="font-semibold text-text">3. Update the app</span> from its official source; old versions can fail to sign in.</li>
-            <li><span className="font-semibold text-text">4. Use the right login:</span> the Apollo TV app takes your website email and password, third-party players take your player login.</li>
+            <li><span className="font-semibold text-text">4. Use the right login:</span> the <Link href="/" className="text-accent hover:text-light-blue">Apollo TV</Link> app takes your website email and password, third-party players take your player login.</li>
             <li><span className="font-semibold text-text">5. Try a wired connection</span> or move closer to the router if video keeps pausing.</li>
           </ol>
         </div>

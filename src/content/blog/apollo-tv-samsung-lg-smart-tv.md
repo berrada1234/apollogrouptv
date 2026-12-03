@@ -34,7 +34,7 @@ Some IPTV player apps are available in Samsung's and LG's app stores and accept 
 
 ## Option 1: Add a streaming stick (recommended)
 
-A streaming stick plugs into one of your TV's HDMI ports and turns any TV into a supported device. It's the most reliable way to watch Apollo Group TV on a Samsung or LG TV, and you get the full Apollo TV app experience.
+A streaming stick plugs into one of your TV's HDMI ports and turns any TV into a supported device. It's the most reliable way to watch [Apollo Group TV](/) on a Samsung or LG TV, and you get the full Apollo TV app experience.
 
 ### What to choose
 

@@ -38,7 +38,7 @@ Two parts matter:
 - **The scheme**, `http://` or `https://`. Most players want it included. Use exactly what your provider gives you.
 - **The port**, the number after the colon, such as `:8080`. Ports tell the server which service you want, as explained in this overview of [ports in computer networking](https://en.wikipedia.org/wiki/Port_%28computer_networking%29). If your server URL includes a port, it must be included; if it doesn't, don't add one.
 
-The examples above are placeholders. Apollo Group TV customers find their real server address in [My Account](/dashboard/subscription) under **Xtream Server**.
+The examples above are placeholders. [Apollo Group TV](/) customers find their real server address in [My Account](/dashboard/subscription) under **Xtream Server**.
 
 ### 2. Username
 

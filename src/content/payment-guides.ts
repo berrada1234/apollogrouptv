@@ -66,7 +66,7 @@ export const paymentGuides: PaymentGuide[] = [
     updated: "2026-11-14",
     intro: [
       "Cash App is the quickest route to Bitcoin for most people in the United States: you probably already have it on your phone, it links to a normal debit card, and it can send Bitcoin straight to another wallet. That last part is what you need here.",
-      "This guide follows the whole trip in order, with a screenshot for every step: choosing your pack on Apollo Group TV, opening your invoice, getting Cash App ready, buying the Bitcoin and sending it. If Cash App is already verified for Bitcoin on your phone, skip Part 2 and you'll be done in a few minutes.",
+      "This guide follows the whole trip in order, with a screenshot for every step: choosing your pack on [Apollo Group TV](/), opening your invoice, getting Cash App ready, buying the Bitcoin and sending it. If Cash App is already verified for Bitcoin on your phone, skip Part 2 and you'll be done in a few minutes.",
     ],
     needs: [
       "An iPhone or Android phone with Cash App installed",
@@ -245,7 +245,7 @@ export const paymentGuides: PaymentGuide[] = [
     region: "US only",
     updated: "2026-11-14",
     intro: [
-      "If you split dinner bills on Venmo, you already have most of what you need. Venmo's Crypto tab lets US users buy Bitcoin with their Venmo balance, bank or debit card, and transfer it to an outside address such as your Apollo Group TV invoice.",
+      "If you split dinner bills on Venmo, you already have most of what you need. Venmo's Crypto tab lets US users buy Bitcoin with their Venmo balance, bank or debit card, and transfer it to an outside address such as your [Apollo Group TV](/) invoice.",
       "The one thing that catches Venmo users out is the transfer step: Venmo treats sending crypto outside the app as a separate feature, and it may ask for extra verification the first time. This guide walks through it so you can plan around it.",
     ],
     needs: [
@@ -342,7 +342,7 @@ export const paymentGuides: PaymentGuide[] = [
     region: "Canada only",
     updated: "2026-11-14",
     intro: [
-      "Shakepay is a Canadian app built around buying Bitcoin with money from your bank. You move Canadian dollars in with Interac e-Transfer, buy Bitcoin, and send it to any Bitcoin address, which is exactly how you pay an Apollo Group TV invoice from Canada.",
+      "Shakepay is a Canadian app built around buying Bitcoin with money from your bank. You move Canadian dollars in with Interac e-Transfer, buy Bitcoin, and send it to any Bitcoin address, which is exactly how you pay an [Apollo Group TV](/) invoice from Canada.",
       "The slowest part is usually the first deposit. Interac transfers often arrive quickly, but a new account or a large amount can take longer. Fund Shakepay before you open your invoice and the rest takes a few minutes.",
     ],
     needs: [
@@ -433,7 +433,7 @@ export const paymentGuides: PaymentGuide[] = [
     region: "Most countries",
     updated: "2026-11-15",
     intro: [
-      "MoonPay is the shortest path if you don't own any Bitcoin and don't want to install a new app. You buy Bitcoin with a card or a phone wallet, and MoonPay sends it straight to the address you give it. Give it your Apollo Group TV invoice address and the purchase and the payment happen in one go.",
+      "MoonPay is the shortest path if you don't own any Bitcoin and don't want to install a new app. You buy Bitcoin with a card or a phone wallet, and MoonPay sends it straight to the address you give it. Give it your [Apollo Group TV](/) invoice address and the purchase and the payment happen in one go.",
       "Because the Bitcoin never sits in an account of yours, there's no separate send step. You do need to pass MoonPay's identity check, which is usually quick if your ID and card details match.",
     ],
     needs: [
@@ -518,7 +518,7 @@ export const paymentGuides: PaymentGuide[] = [
     region: "Worldwide",
     updated: UPDATED,
     intro: [
-      "Apollo Group TV doesn't charge cards directly. Instead, your card buys Bitcoin through a service you choose, and that Bitcoin pays your invoice. It sounds like an extra step, but in practice it's one or two screens more than a normal checkout.",
+      "[Apollo Group TV](/) doesn't charge cards directly. Instead, your card buys Bitcoin through a service you choose, and that Bitcoin pays your invoice. It sounds like an extra step, but in practice it's one or two screens more than a normal checkout.",
       "This guide helps you pick the right service for your card and country, then sends you to the detailed guide for it.",
     ],
     needs: [
@@ -671,7 +671,7 @@ export const paymentGuides: PaymentGuide[] = [
     region: "US only",
     updated: UPDATED,
     intro: [
-      "Zelle moves dollars between US bank accounts in minutes, straight from your bank's app. When Zelle appears as a payment method at checkout, you can pay your Apollo Group TV invoice without touching Bitcoin at all.",
+      "Zelle moves dollars between US bank accounts in minutes, straight from your bank's app. When Zelle appears as a payment method at checkout, you can pay your [Apollo Group TV](/) invoice without touching Bitcoin at all.",
       "Zelle payments are checked by our team instead of the blockchain, so two details matter more than usual: the invoice number in your memo, and pressing **I Have Paid** when you're done.",
     ],
     needs: [
@@ -745,7 +745,7 @@ export const paymentGuides: PaymentGuide[] = [
     region: "Worldwide",
     updated: UPDATED,
     intro: [
-      "Every Bitcoin transaction pays a small fee to the miners who add it to the blockchain. That fee isn't charged by Apollo Group TV, and it doesn't go to us. It's the cost of moving Bitcoin, and it's paid by whoever sends.",
+      "Every Bitcoin transaction pays a small fee to the miners who add it to the blockchain. That fee isn't charged by [Apollo Group TV](/), and it doesn't go to us. It's the cost of moving Bitcoin, and it's paid by whoever sends.",
       "Understanding one rule saves most payment problems: **the address has to receive the full BTC amount on your invoice**. How you make sure of that depends on whether your app adds the fee on top or takes it out of what you send.",
     ],
     needs: ["Your Apollo Group TV payment window open", "The app or wallet you'll send from"],
@@ -822,7 +822,7 @@ export const paymentGuides: PaymentGuide[] = [
     region: "All customers",
     updated: UPDATED,
     intro: [
-      "Paying for Apollo Group TV takes four stages: you choose a pack, pay your invoice, we confirm the payment, and your login appears in your account. This page explains each stage and what you'll see, so nothing on the way is a surprise.",
+      "Paying for your [Apollo Group TV subscription](/plans) takes four stages: you choose a pack, pay your invoice, we confirm the payment, and your login appears in your account. This page explains each stage and what you'll see, so nothing on the way is a surprise.",
       "Every pack is a one-time payment for a fixed period. Nothing renews automatically, and you only ever pay through your own account.",
     ],
     needs: ["An Apollo Group TV account ([create one free](/create-account))", "A payment method from the [payment guides](/payment-guides)"],

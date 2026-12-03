@@ -22,7 +22,7 @@ export const renewal = {
     { t: "Keep watching", b: "Once payment is confirmed, our team activates the new period. Check My Account." },
   ],
   body: `
-Renewing Apollo Group TV is a little different from renewing a streaming app that bills you every month. Every pack is a one-time payment for a fixed number of days, and nothing renews on its own. That means you're always in control of when you pay, but it also means you need to renew yourself before your pack runs out if you want to keep watching without a break.
+Renewing an [Apollo Group TV subscription](/plans) is a little different from renewing a streaming app that bills you every month. Every pack is a one-time payment for a fixed number of days, and nothing renews on its own. That means you're always in control of when you pay, but it also means you need to renew yourself before your pack runs out if you want to keep watching without a break.
 
 The exact dashboard steps are right below. After them you'll find how to log in, what to have ready, and what to do if a renewal gets stuck.
 

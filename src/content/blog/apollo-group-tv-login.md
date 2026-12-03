@@ -11,7 +11,7 @@ excerpt: Apollo Group TV has two logins: your account email and password, and a 
 answer: To log in to Apollo Group TV, go to the Sign in page on {{officialDomain}} and enter the email and password you used to create your account. The same email and password sign you in to the Apollo TV app. Third-party players such as UHF use a separate player login (server URL, username and password) shown under My Accounts in your dashboard. If you forget your password, use "Forgot password?" on the Sign in page; the reset link lasts 30 minutes.
 ---
 
-Most sign-in problems with Apollo Group TV come from one mix-up: there are two different logins, and they don't work in each other's place. Your **account login** is the email and password you chose when you signed up. Your **player login** is a server URL, username and password made for IPTV player apps. Type the account password into a player app, or the player password into the website, and you'll get "invalid username or password" every time.
+Most sign-in problems with [Apollo Group TV](/) come from one mix-up: there are two different logins, and they don't work in each other's place. Your **account login** is the email and password you chose when you signed up. Your **player login** is a server URL, username and password made for IPTV player apps. Type the account password into a player app, or the player password into the website, and you'll get "invalid username or password" every time.
 
 This guide shows where each login is used, how to sign in step by step, and how to fix the problems people hit most.
 

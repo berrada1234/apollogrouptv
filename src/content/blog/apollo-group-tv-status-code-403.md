@@ -35,7 +35,7 @@ Each pack includes a set number of devices. If an old phone, a second TV or a de
 
 ### 3. The app is out of date
 
-Older versions of the Apollo TV app can stop working with the service. If the 403 screen also asks you to **upgrade to the latest version**, start here. An app update alone fixes it in that case.
+Older versions of the [Apollo TV](/) app can stop working with the service. If the 403 screen also asks you to **upgrade to the latest version**, start here. An app update alone fixes it in that case.
 
 ### 4. The wrong login in a third-party player
 

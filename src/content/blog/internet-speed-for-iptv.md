@@ -76,7 +76,7 @@ A family of four on a weekday evening:
 
 A plan advertised at 100 Mbps leaves reasonable room in this example. A plan at 50 Mbps would be tight, and evenings would be when it shows.
 
-Remember that two TVs watching Apollo Group TV at once also count against your pack's connection limit. Our article on [IPTV connection limits](/blog/iptv-connection-limit) explains how those work.
+Remember that two TVs watching [Apollo Group TV](/) at once also count against your pack's connection limit. Our article on [IPTV connection limits](/blog/iptv-connection-limit) explains how those work.
 
 ## Speed isn't everything: ping, jitter and packet loss
 

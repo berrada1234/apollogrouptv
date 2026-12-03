@@ -49,7 +49,7 @@ An M3U8 file is an M3U playlist saved with UTF-8 text encoding, which handles no
 You'll need:
 
 - **VLC media player.** Download it only from the official site, [videolan.org](https://www.videolan.org/vlc/), or your device's official app store.
-- **Your M3U URL.** Apollo Group TV customers can copy it from [My Account](/dashboard/subscription) once their subscription is active. It appears as **M3U URL**, with a copy button.
+- **Your M3U URL.** With an [Apollo Group TV subscription](/plans), you can copy it from [My Account](/dashboard/subscription) once their subscription is active. It appears as **M3U URL**, with a copy button.
 - **A steady connection.** VLC streams live, so a weak connection shows up as stuttering. Our guide to [internet speed for IPTV](/blog/internet-speed-for-iptv) explains what you need.
 
 > **Keep your M3U URL private.** It usually contains your username and password. Anyone with the link can use your subscription and your connections, so treat it like a password.

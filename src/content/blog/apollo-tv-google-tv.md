@@ -11,7 +11,7 @@ excerpt: Google TV runs on Android TV, so the Android TV method applies. Here's 
 answer: Yes. Apollo Group TV works on Google TV devices such as the Chromecast with Google TV, the Google TV Streamer and TVs with Google TV built in. Google TV runs Android TV OS, so the Apollo TV app installs with the Downloader app once you turn on developer options and allow Downloader to install unknown apps.
 ---
 
-Google TV is the interface Google puts on many streaming devices and smart TVs: the Chromecast with Google TV, the Google TV Streamer, and TVs from brands that ship with Google TV built in. If you own one, you're closer to watching Apollo Group TV than you might think.
+Google TV is the interface Google puts on many streaming devices and smart TVs: the Chromecast with Google TV, the Google TV Streamer, and TVs from brands that ship with Google TV built in. If you own one, you're closer to watching [Apollo Group TV](/) than you might think.
 
 Underneath its interface, Google TV runs Android TV OS. That means the Android TV installation method, which our [Fire TV and Android TV guide](/guides/fire-tv-android-tv) covers, applies here too. Only the menus are in different places, so each step below uses the Google TV menu names. Storage, performance and common problems come after.
 

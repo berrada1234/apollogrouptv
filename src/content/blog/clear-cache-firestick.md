@@ -62,7 +62,7 @@ Some recent Fire OS versions add an option under **Settings > Applications** to 
 
 ### Clearing cache for the Apollo TV app
 
-If the Apollo TV app is slow to load channels or shows outdated artwork, clear its cache the same way: **Settings > Applications > Manage Installed Applications > Apollo TV > Clear cache**. Then open the app again. The first load may take a few seconds longer while it rebuilds the cache, and after that it should be quicker than before.
+If the [Apollo TV](/) app is slow to load channels or shows outdated artwork, clear its cache the same way: **Settings > Applications > Manage Installed Applications > Apollo TV > Clear cache**. Then open the app again. The first load may take a few seconds longer while it rebuilds the cache, and after that it should be quicker than before.
 
 If the app still misbehaves after clearing cache, check that it's up to date. Our guide to [updating the Apollo TV app on a Firestick](/blog/update-apollo-tv-firestick) shows how, including what to do if an update won't install.
 

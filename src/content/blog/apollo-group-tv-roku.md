@@ -11,7 +11,7 @@ excerpt: A straight answer for Roku owners, why Roku works differently from Fire
 answer: No, the Apollo TV app can't be installed on Roku. Roku devices run Roku OS and only install channels from the Roku Channel Store, so Android app files don't work on them. Roku owners can still watch on the same TV by plugging a supported streaming stick into a spare HDMI port, or by using screen mirroring or AirPlay.
 ---
 
-Roku is one of the most popular ways to stream in North America. Many households have a Roku stick or box, or a TV with Roku built in, so it's natural to search for how to download Apollo Group TV on a Roku. The Apollo TV app can't be installed on Roku devices today. Most Roku owners can still watch Apollo Group TV on the same television, often with a setup that costs little or nothing.
+Roku is one of the most popular ways to stream in North America. Many households have a Roku stick or box, or a TV with Roku built in, so it's natural to search for how to download [Apollo Group TV](/) on a Roku. The Apollo TV app can't be installed on Roku devices today. Most Roku owners can still watch Apollo Group TV on the same television, often with a setup that costs little or nothing.
 
 Roku runs its own operating system with its own app store, and that one fact explains everything below. After it come four options, most reliable first, and a list of Roku tricks that don't work, so you don't lose an evening to them.
 

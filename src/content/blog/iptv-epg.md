@@ -32,7 +32,7 @@ A complete guide entry usually includes:
 - **A short description** of the programme or episode.
 - **Category**, such as sport, news or film, on some guides.
 
-In the Apollo TV app, the live TV guide lists channels by category and shows what's on now, so you can switch straight to a programme instead of guessing which channel it's on.
+In the [Apollo TV](/) app, the live TV guide lists channels by category and shows what's on now, so you can switch straight to a programme instead of guessing which channel it's on.
 
 ### EPG vs channel list
 

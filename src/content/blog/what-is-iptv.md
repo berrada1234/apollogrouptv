@@ -13,7 +13,7 @@ answer: IPTV stands for Internet Protocol Television: TV channels and video deli
 
 IPTV is one of those terms everyone in streaming uses and few people explain. It sounds technical, but the idea is simple: television delivered over an internet connection instead of a cable, satellite dish or aerial. If you've watched live TV in an app on your phone or a streaming stick, you've already used something very close to it.
 
-Here it is in plain English: what the letters mean, how a live channel reaches your screen, what you need at home, and how to judge a provider. Apollo Group TV is the worked example, but the principles apply to any IPTV service.
+Here it is in plain English: what the letters mean, how a live channel reaches your screen, what you need at home, and how to judge a provider. [Apollo Group TV](/) is the worked example, but the principles apply to any IPTV service.
 
 ## IPTV in one paragraph
 

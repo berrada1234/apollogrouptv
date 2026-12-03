@@ -15,7 +15,7 @@ The channel won't load, the app spins forever, or you get a "connection failed" 
 
 Work through the checks below in order. Each one rules out one cause, and by the end you'll either be watching again or know exactly what to tell our support team.
 
-Apollo Group TV doesn't run a public status page at the moment, so nothing on this page shows live service status. What it does is help you work out where a problem is, which is faster than waiting to find out whether anyone else is affected.
+[Apollo Group TV](/) doesn't run a public status page at the moment, so nothing on this page shows live service status. What it does is help you work out where a problem is, which is faster than waiting to find out whether anyone else is affected.
 
 **Prefer video?** Watch our 4-minute walkthrough on YouTube: [Apollo Group TV Not Working on Firestick? 7 Easy Fixes](https://youtu.be/JP7FoZwANJc).
 
