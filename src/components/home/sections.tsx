@@ -384,6 +384,22 @@ export function PlansSection({ plans, checkout, methods = [] }: { plans: Plan[];
 
   return (
     <Section>
+      {/* Activation strip: what the customer gets by email, and where the login appears. */}
+      <div className="mx-auto mb-10 flex max-w-3xl flex-col items-center gap-3 rounded-2xl border border-primary/30 bg-primary/[0.07] px-5 py-4 text-center sm:flex-row sm:gap-4 sm:text-left">
+        <span className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-[image:var(--spectrum)] px-2.5 py-1 text-xs font-bold tracking-wide text-on-primary">
+          <Mail className="h-3.5 w-3.5" aria-hidden />
+          PRO
+        </span>
+        <p className="text-sm leading-6 text-muted sm:text-[15px]">
+          <span className="font-semibold text-text">Payment confirmed by email as soon as it clears.</span>{" "}
+          Your login appears in{" "}
+          <Link href="/dashboard/subscription" className="font-medium text-accent hover:text-light-blue">
+            My Account
+          </Link>{" "}
+          as soon as your pack is active.
+        </p>
+      </div>
+
       <SectionHeader align="center" eyebrow={c.eyebrow} title={c.h2} description={<RichText text={c.description} />} />
 
       <ul className="mx-auto mt-8 flex flex-wrap justify-center gap-x-8 gap-y-3">
