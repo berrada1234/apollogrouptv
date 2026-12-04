@@ -32,7 +32,7 @@ export function WhatsAppHelp({ whatsapp }: { whatsapp: string }) {
         <section
           role="dialog"
           aria-label="Contact our team"
-          className="w-[min(24rem,calc(100vw-2.5rem))] overflow-hidden rounded-[22px] border border-white/10 bg-[#0a0f26]/[0.97] shadow-[0_30px_80px_-20px_rgb(0_0_0/0.8)] backdrop-blur-xl"
+          className="w-[min(26rem,calc(100vw-2.5rem))] overflow-hidden rounded-[22px] border border-white/10 bg-[#0a0f26]/[0.97] shadow-[0_30px_80px_-20px_rgb(0_0_0/0.8)] backdrop-blur-xl"
         >
           <span className="pointer-events-none block h-px bg-[image:var(--spectrum)] opacity-70" aria-hidden />
           <header className="flex items-center gap-3 px-4 pb-3 pt-3.5">
@@ -61,7 +61,7 @@ export function WhatsAppHelp({ whatsapp }: { whatsapp: string }) {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Talk to a person: chat with our team on WhatsApp (opens in a new tab)"
-            className="group mx-3 mb-3 flex items-center gap-2.5 rounded-2xl border border-[#25D366]/25 bg-[#25D366]/[0.07] py-2.5 pl-2.5 pr-2 transition hover:border-[#25D366]/50 hover:bg-[#25D366]/[0.12]"
+            className="group mx-2 mb-2 flex items-center gap-2.5 rounded-2xl border border-[#25D366]/25 bg-[#25D366]/[0.07] py-2.5 pl-2 pr-2 sm:mx-3 sm:mb-3 sm:pl-2.5 transition hover:border-[#25D366]/50 hover:bg-[#25D366]/[0.12]"
           >
             <span className="relative grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#25D366] text-white">
               <WhatsAppIcon className="h-5 w-5" />

@@ -3,6 +3,9 @@ import { cache } from "react";
 import { z } from "zod";
 import { db } from "@/lib/db";
 
+/** Used whenever the saved WhatsApp number is empty, so the WhatsApp buttons always have a number. */
+export const DEFAULT_WHATSAPP = "12342881749";
+
 const url = z.union([z.literal(""), z.url({ protocol: /^https?$/ })]);
 
 export const settingsSchemas = {
@@ -131,7 +134,8 @@ export const defaultSettings: Settings = {
     supportEmail: "",
     supportPhone: "",
     supportHours: "",
-    whatsapp: "",
+    // The team WhatsApp (+1 234 288 1749), asked for by the owner 2026-12-04.
+    whatsapp: DEFAULT_WHATSAPP,
     address: "",
   },
   social: { x: "", facebook: "", instagram: "", youtube: "", telegram: "", tiktok: "", pinterest: "", linkedin: "", reddit: "", quora: "", tumblr: "", whatsapp: "" },
@@ -182,5 +186,6 @@ export const getSettings = cache(async (): Promise<Settings> => {
     const parsed = settingsSchemas[key].safeParse({ ...defaultSettings[key], ...(row.value as object) });
     if (parsed.success) (result as Record<SettingsKey, unknown>)[key] = parsed.data;
   }
+  if (!result.general.whatsapp) result.general.whatsapp = DEFAULT_WHATSAPP;
   return result;
 });
