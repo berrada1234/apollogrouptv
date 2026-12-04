@@ -3,13 +3,14 @@ import { AssistantWidget } from "@/components/assistant-widget";
 import { CardGlowTracker } from "@/components/card-glow-tracker";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { WhatsAppHelp } from "@/components/whatsapp-help";
 import { assistantProvider } from "@/lib/assistant-providers";
 import { getSettings } from "@/lib/settings";
 
 export default async function MarketingLayout({ children }: { children: React.ReactNode }) {
   // The assistant shows only once Cloudflare Workers AI (or an Anthropic key) is configured on the server.
   const assistant = assistantProvider() !== null;
-  const whatsapp = assistant ? await getSettings().then((s) => s.general.whatsapp).catch(() => "") : "";
+  const whatsapp = await getSettings().then((s) => s.general.whatsapp).catch(() => "");
   return (
     <>
       <SiteHeader />
@@ -19,7 +20,7 @@ export default async function MarketingLayout({ children }: { children: React.Re
       </main>
       <SiteFooter />
       <CardGlowTracker />
-      {assistant && <AssistantWidget whatsapp={whatsapp} />}
+      {assistant ? <AssistantWidget whatsapp={whatsapp} /> : whatsapp ? <WhatsAppHelp whatsapp={whatsapp} /> : null}
     </>
   );
 }

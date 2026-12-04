@@ -17,6 +17,15 @@ const STARTERS = [
   { icon: RotateCcw, text: "What's the refund policy?" },
 ];
 
+/** WhatsApp glyph (currentColor). */
+function WhatsAppIcon({ className = "h-5 w-5" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden="true">
+      <path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.24 9.43-9.45 9.43m8.04-17.47A11.3 11.3 0 0 0 12.05.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.65l6.04-1.58a11.3 11.3 0 0 0 5.43 1.38h.01c6.26 0 11.36-5.1 11.36-11.37 0-3.04-1.18-5.89-3.33-8.04" />
+    </svg>
+  );
+}
+
 /** The site's prism mark on a dark disc: the assistant's face in the header and beside every reply. */
 function Avatar({ size = 32, live = false }: { size?: number; live?: boolean }) {
   return (
@@ -178,15 +187,18 @@ export default function AssistantPanel({ open, onClose, whatsapp }: { open: bool
         <Avatar size={40} live />
         <div className="min-w-0 flex-1">
           <p className="font-hero text-[1.0625rem] font-medium tracking-[-0.02em] text-text">Apollo Help</p>
-          <p className="text-xs text-emerald-300/90">Online 24/7</p>
+          <p className="text-xs text-muted">
+            <b className="font-semibold text-emerald-300">Online</b> now, replies in seconds
+          </p>
         </div>
-        <a
-          href={humanHref}
-          {...(whatsapp ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-          className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/10 px-3 text-xs font-medium text-muted transition-colors hover:border-primary/40 hover:text-text"
-        >
-          <Headset className="h-3.5 w-3.5" aria-hidden /> A person
-        </a>
+        {!whatsapp ? (
+          <a
+            href={humanHref}
+            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/10 px-3 text-xs font-medium text-muted transition-colors hover:border-primary/40 hover:text-text"
+          >
+            <Headset className="h-3.5 w-3.5" aria-hidden /> A person
+          </a>
+        ) : null}
         <button
           type="button"
           onClick={onClose}
@@ -196,6 +208,34 @@ export default function AssistantPanel({ open, onClose, whatsapp }: { open: bool
           <X className="h-4 w-4" aria-hidden />
         </button>
       </header>
+
+      {/* The way to a person: the whole row opens WhatsApp, the green pill is the visible button */}
+      {whatsapp ? (
+        <a
+          href={humanHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Talk to a person: chat with our team on WhatsApp (opens in a new tab)"
+          className="group mx-4 mb-3 flex items-center gap-2.5 rounded-2xl border border-[#25D366]/25 bg-[#25D366]/[0.07] py-2.5 pl-2.5 pr-2 transition hover:border-[#25D366]/50 hover:bg-[#25D366]/[0.12] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]"
+        >
+          <span className="relative grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#25D366] text-white">
+            <WhatsAppIcon className="h-5 w-5" />
+            <span className="absolute -right-0.5 -top-0.5 grid h-3.5 w-3.5 place-items-center rounded-full bg-[#0a0f26]">
+              <span className="h-2.5 w-2.5 rounded-full bg-[#25D366]" />
+            </span>
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block truncate text-sm font-bold leading-tight text-text">Talk to a person</span>
+            <span className="block truncate text-xs leading-tight text-muted">Our team on WhatsApp</span>
+          </span>
+          <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#25D366] px-3 py-2 text-xs font-bold text-[#052e16] shadow-[0_8px_20px_-8px_rgb(37_211_102/0.7)] transition group-hover:brightness-105">
+            <WhatsAppIcon className="h-4 w-4" />
+            {/* Shorter on narrow phones, so "Our team on WhatsApp" stays whole */}
+            <span className="min-[410px]:hidden">Chat now</span>
+            <span className="hidden min-[410px]:inline">Chat on WhatsApp</span>
+          </span>
+        </a>
+      ) : null}
 
       <div ref={listRef} className="flex-1 space-y-5 overflow-y-auto overscroll-contain border-t border-white/[0.06] px-4 py-5" aria-live="polite">
         <Reply>

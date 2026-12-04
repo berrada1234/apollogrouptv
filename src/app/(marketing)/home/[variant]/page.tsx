@@ -360,7 +360,8 @@ export default async function HomePage({ params }: PageProps<"/home/[variant]">)
       </Band>
       <FinalCta fromMonthly={fromMonthly} maxSave={maxSave} />
       {/* The chat assistant (in the layout) takes this corner when it's switched on. */}
-      {!assistantProvider() && <FloatingHelp whatsapp={settings.general.whatsapp} />}
+      {/* With a WhatsApp number the layout shows the WhatsApp card instead */}
+      {!assistantProvider() && !settings.general.whatsapp && <FloatingHelp whatsapp="" />}
     </>
   );
 }
