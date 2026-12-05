@@ -43,10 +43,6 @@ export const generalGuides: Guide[] = [
         body: "Add your full name, email and password, confirm the password and accept the terms. The checklist under the password field shows which rules are met.",
       },
       {
-        title: "Verify your email",
-        body: "Enter the 6-digit code from the email we send. It's valid for 10 minutes; if it expires, request a new one on the same screen.",
-      },
-      {
         title: "Choose a plan",
         body: "In your dashboard, open My Plan, compare the options and request the one you want. Our team confirms activation in a support ticket.",
       },

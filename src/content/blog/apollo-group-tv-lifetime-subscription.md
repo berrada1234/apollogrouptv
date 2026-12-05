@@ -117,7 +117,7 @@ If you've already paid for a fake lifetime deal, report it. In the US you can fi
 ## How to get the longest official access, step by step
 
 1. **Go to {{officialDomain}}** and check the address bar before you type anything.
-2. **Create an account** and confirm your email with the 6-digit code.
+2. **Create an account** with your name, email and a password.
 3. **Choose the Diamond Pack** on the [plans page](/plans) for two years of access, or a shorter pack if you'd rather try the service first.
 4. **Pay inside your account** using one of the [payment methods](/payment-methods) listed there. Your invoice stays in your dashboard.
 5. **Install the app** on your device by following the official [setup guides](/guides).

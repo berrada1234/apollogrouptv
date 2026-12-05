@@ -9,7 +9,6 @@ import {
 import { RememberPlan } from "@/components/checkout/remember-plan";
 import { AuthSteps } from "@/components/auth-steps";
 import { CreateAccountForm } from "@/components/forms/auth-forms";
-import { skipEmailVerification } from "@/lib/auth";
 import { isValidReferralCode } from "@/lib/referral";
 import { getCurrentUser } from "@/lib/session";
 
@@ -35,16 +34,13 @@ export default async function CreateAccountPage({
         Create your account
       </h1>
       <p className="mt-2 text-muted">
-        {skipEmailVerification
-          ? "Local testing mode: email verification is off, so you'll go straight to your dashboard."
-          : "It takes less than a minute. We’ll email you a 6-digit code to confirm your address."}
+        It takes less than a minute. No email code: you go straight to your account.
       </p>
       {plan && <SelectedPlanCard plan={plan} />}
       {plan && <RememberPlan slug={plan.slug} />}
       <div className="mt-8">
         <CreateAccountForm
           referralCode={ref && isValidReferralCode(ref) ? ref : undefined}
-          verifyEmail={!skipEmailVerification}
           next={next}
         />
       </div>

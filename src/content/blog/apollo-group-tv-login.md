@@ -44,7 +44,7 @@ Some devices watch through a separate player app instead of the Apollo TV app. O
 4. Tick **Keep me signed in on this device** if it's your own computer or phone. Leave it unticked on a shared device.
 5. Select **Sign in**. Your dashboard opens, with your plan, invoices and My Accounts.
 
-New here? [Create an account](/create-account) first. After you sign up, we email you a **6-digit code** to confirm your address. The code is valid for 10 minutes, and you can ask for a new one after 60 seconds. The [account setup guide](/guides/account-setup) walks through each screen.
+New here? [Create an account](/create-account) first. Sign-up needs no email code: your account opens as soon as you press Create account. The [account setup guide](/guides/account-setup) walks through each screen.
 
 ### Where is the client portal?
 
@@ -78,10 +78,9 @@ Work down this list. Most people are back in by step 3.
 1. **Check which login you're using.** Website or Apollo TV app: account email and password. UHF or another player: the player login from My Accounts.
 2. **Retype the password slowly.** Watch for an extra space at the end, Caps Lock, and autofill entering an old password.
 3. **Reset the password** with "Forgot password?" if you're not sure what it is.
-4. **Verify your email.** If you never entered the 6-digit code, the site sends you a new one when you try to sign in.
-5. **Wait a minute after several tries.** Sign-in is rate-limited to protect accounts, so repeated attempts are paused briefly.
-6. **Update or reinstall the app.** Install the latest version from the official link in your device's guide, then sign in again.
-7. **Check whether the service has a problem.** If you're signed in but nothing plays, read [Is Apollo TV down?](/blog/is-apollo-tv-down) before changing anything else.
+4. **Wait a minute after several tries.** Sign-in is rate-limited to protect accounts, so repeated attempts are paused briefly.
+5. **Update or reinstall the app.** Install the latest version from the official link in your device's guide, then sign in again.
+6. **Check whether the service has a problem.** If you're signed in but nothing plays, read [Is Apollo TV down?](/blog/is-apollo-tv-down) before changing anything else.
 
 Still stuck? The [troubleshooting guide](/guides/troubleshooting) covers sign-in and playback errors, and our support team can check your account directly.
 

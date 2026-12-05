@@ -97,7 +97,7 @@ export const paymentGuides: PaymentGuide[] = [
           },
           {
             title: "Create your free account",
-            body: "Enter your full name, your email and a password, tick the box to accept the Terms, and press **Create account**. The pack you picked stays selected while you sign up. Then type the 6-digit code we email you to confirm your address.",
+            body: "Enter your full name, your email and a password, tick the box to accept the Terms, and press **Create account**. The pack you picked stays selected while you sign up. Your account opens straight away, with no email code to type.",
             tip: "Use an email you can open on your phone. The code and your activation notice both go there.",
             image: { src: `${IMG}/apollo-create-account.webp`, alt: "Apollo Group TV Create your account form with the selected Diamond Pack shown above the name, email and password fields", width: 720, height: 1169, kind: "panel" },
           },

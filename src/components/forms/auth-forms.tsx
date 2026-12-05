@@ -102,12 +102,9 @@ export function SignInForm({ next }: { next?: string }) {
 
 export function CreateAccountForm({
   referralCode,
-  verifyEmail = true,
   next,
 }: {
   referralCode?: string;
-  /** false only in local testing mode */
-  verifyEmail?: boolean;
   /** Where to land after sign-up, e.g. the checkout for a pack chosen on the Plans page. */
   next?: string;
 }) {
@@ -137,13 +134,9 @@ export function CreateAccountForm({
       .email({ name: values.name, email: values.email, password: values.password, ...(values.phone ? { phone: values.phone } : {}) })
       .catch(() => ({ error: { message: NETWORK_ERROR } }));
     if (error) return setMsg({ ok: false, message: authErrorMessage(error) });
-    // Local testing mode signs the new account in immediately — go straight on.
-    if (!verifyEmail) {
-      router.replace(safeRedirect(next));
-      router.refresh();
-      return;
-    }
-    router.push(verifyPath(values.email, next));
+    // The new account is signed in straight away: go on to the checkout or the dashboard.
+    router.replace(safeRedirect(next));
+    router.refresh();
   });
 
   return (
@@ -185,7 +178,7 @@ export function CreateAccountForm({
           </p>
         ) : (
           <p id="email-hint" className="mt-1.5 text-xs text-muted">
-            We’ll send your verification code here.
+            We’ll send your invoices and payment confirmations here.
           </p>
         )}
       </Field>
@@ -230,9 +223,9 @@ export function CreateAccountForm({
       </div>
       <FormMessage ok={msg?.ok} message={msg?.message} />
       <Button type="submit" size="lg" className="w-full" loading={isSubmitting}>
-        {verifyEmail ? "Create account and get my code" : "Create account"}
+        Create account
       </Button>
-      <p className="text-center text-xs text-muted">No payment is taken now. You choose and pay for a pack after confirming your email.</p>
+      <p className="text-center text-xs text-muted">No payment is taken now. You choose and pay for a pack next.</p>
     </form>
   );
 }

@@ -11,7 +11,6 @@ export const metadata: Metadata = {
 /** What really happens after sign-up, in order. Kept free of database reads: some auth pages are built statically. */
 const journey = [
   { t: "Create your account", b: "Name, email and a password. It takes about a minute." },
-  { t: "Confirm your email", b: "Enter the 6-digit code we email you." },
   { t: "Choose a pack and pay", b: "Three months to two years, paid once. Nothing renews by itself." },
   { t: "Start watching", b: "Our team activates your pack and you install the app on your device." },
 ];

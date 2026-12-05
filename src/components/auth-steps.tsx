@@ -1,11 +1,11 @@
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-const STEPS = ["Account", "Verify", "Choose pack"];
+const STEPS = ["Account", "Choose pack"];
 
-/** Three-step progress for sign-up: shows where the customer is and what's left. */
-export function AuthSteps({ current, last }: { current: 1 | 2 | 3; last?: string }) {
-  const steps = last ? [...STEPS.slice(0, 2), last] : STEPS;
+/** Sign-up progress: shows where the customer is and what's left. */
+export function AuthSteps({ current, last }: { current: 1 | 2; last?: string }) {
+  const steps = last ? [STEPS[0], last] : STEPS;
   return (
     <ol className="mb-8 flex items-center gap-2 text-xs" aria-label={`Step ${current} of ${steps.length}`}>
       {steps.map((label, i) => {

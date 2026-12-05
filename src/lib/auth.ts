@@ -10,7 +10,7 @@ import { notifyAdmins, notifyUser } from "@/lib/notify";
 import { generateReferralCode, REFERRAL_COOKIE } from "@/lib/referral";
 import { OTP_LENGTH, OTP_MINUTES } from "@/lib/otp";
 import { normalizePhone } from "@/lib/phone";
-import { isLocalUrl, siteConfig } from "@/lib/site";
+import { siteConfig } from "@/lib/site";
 
 function readCookie(header: string | null | undefined, name: string) {
   if (!header) return null;
@@ -29,10 +29,6 @@ async function assignReferralCode(userId: string) {
   }
 }
 
-/**
- * Local testing switch: AUTH_SKIP_EMAIL_VERIFICATION="true" lets new accounts sign in straight away.
- * It only takes effect when the site runs on localhost, so it can never weaken a deployed site.
- */
 /** Welcome note for the customer and a "new registration" alert for admins. */
 async function notifyNewAccount(user: { id: string; name: string; email: string; createdAt: Date; phone?: string | null }) {
   await notifyUser(user.id, {
@@ -73,9 +69,6 @@ async function recordStaffSignIn(session: { userId: string; ipAddress?: string |
   });
 }
 
-export const skipEmailVerification =
-  process.env.AUTH_SKIP_EMAIL_VERIFICATION === "true" && isLocalUrl(process.env.BETTER_AUTH_URL ?? siteConfig.url);
-
 export const auth = betterAuth({
   appName: siteConfig.name,
   baseURL: process.env.BETTER_AUTH_URL ?? siteConfig.url,
@@ -85,10 +78,11 @@ export const auth = betterAuth({
 
   emailAndPassword: {
     enabled: true,
-    requireEmailVerification: !skipEmailVerification,
+    // Sign-up needs no email code: new accounts are signed in straight away.
+    requireEmailVerification: false,
     minPasswordLength: 10,
     maxPasswordLength: 128,
-    autoSignIn: skipEmailVerification,
+    autoSignIn: true,
     revokeSessionsOnPasswordReset: true,
     resetPasswordTokenExpiresIn: 60 * 30,
     sendResetPassword: async ({ user, url }) => {
@@ -102,10 +96,10 @@ export const auth = betterAuth({
     },
   },
 
-  // Verification uses a 6-digit code (the emailOTP plugin below supplies the sender), so it can be typed on any device.
+  // No code at sign-up or sign-in. Older unverified accounts can still ask for a code from Security (emailOTP plugin below).
   emailVerification: {
-    sendOnSignUp: !skipEmailVerification,
-    sendOnSignIn: !skipEmailVerification,
+    sendOnSignUp: false,
+    sendOnSignIn: false,
     autoSignInAfterVerification: true,
   },
 
@@ -153,10 +147,10 @@ export const auth = betterAuth({
   databaseHooks: {
     user: {
       create: {
-        // In local testing mode accounts start verified, so dashboards and admin promotion work without email.
+        // Accounts start verified: sign-up no longer asks for an email code.
         before: async (user) => {
           const phone = normalizePhone((user as { phone?: unknown }).phone);
-          return { data: { ...user, phone, ...(skipEmailVerification ? { emailVerified: true } : {}) } };
+          return { data: { ...user, phone, emailVerified: true } };
         },
         after: async (user, ctx) => {
           await assignReferralCode(user.id);
