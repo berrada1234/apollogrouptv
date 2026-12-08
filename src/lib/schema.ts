@@ -19,9 +19,18 @@ export const organizationRef = {
   "@type": "Organization",
   "@id": ORG_ID,
   name: siteConfig.name,
+  alternateName: "Apollo TV",
   url: siteConfig.url,
   logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
 };
+
+/**
+ * Public profiles for Organization.sameAs: only what the owner entered in Admin → Settings → Social, never invented.
+ * Private invite links (Telegram "+", WhatsApp chat) are not public profiles, so they stay in the footer only.
+ */
+export function profileLinks(social: Record<string, string>) {
+  return Object.values(social).filter((u) => u && !/t\.me\/\+|t\.me\/joinchat|chat\.whatsapp\.com|wa\.me\//.test(u));
+}
 
 export const websiteRef = { "@type": "WebSite", "@id": SITE_ID, name: siteConfig.name, url: siteConfig.url };
 

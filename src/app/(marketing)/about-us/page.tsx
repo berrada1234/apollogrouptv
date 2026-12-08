@@ -28,7 +28,7 @@ import {
 import { getSettings } from "@/lib/settings";
 import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
-import { organizationRef, webPageNode } from "@/lib/schema";
+import { ORG_ID, organizationRef, profileLinks, webPageNode } from "@/lib/schema";
 import { shareImage } from "@/lib/share-image";
 
 export const dynamic = "force-dynamic";
@@ -43,6 +43,20 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about-us" },
   openGraph: { ...shareImage, title, description, url: "/about-us" },
 };
+
+/** Profiles listed on the page, in this order, when the owner has entered them in Admin → Settings → Social. */
+const PROFILE_LABELS = {
+  youtube: "YouTube",
+  x: "X",
+  facebook: "Facebook",
+  instagram: "Instagram",
+  tiktok: "TikTok",
+  pinterest: "Pinterest",
+  linkedin: "LinkedIn",
+  reddit: "Reddit",
+  quora: "Quora",
+  tumblr: "Tumblr",
+} as const;
 
 const practices = [
   {
@@ -72,16 +86,24 @@ export default async function AboutPage() {
   const { entityName, entityAddress, officialDomain } = settings.legal;
   const { supportEmail } = settings.general;
 
+  const sameAs = profileLinks(settings.social);
+  const profiles = (Object.keys(PROFILE_LABELS) as (keyof typeof PROFILE_LABELS)[])
+    .filter((k) => settings.social[k] && sameAs.includes(settings.social[k]))
+    .map((k) => ({ label: PROFILE_LABELS[k], href: settings.social[k] }));
+
+  // The entity home: this page is about the organization, and carries its full description.
   const jsonLd = webPageNode({
     path: "/about-us",
     name: title,
     type: "AboutPage",
     extra: {
+      mainEntity: { "@id": ORG_ID },
       about: {
         ...organizationRef,
-        alternateName: "Apollo TV",
+        description: siteConfig.description,
         ...(entityName ? { legalName: entityName } : {}),
         ...(entityAddress ? { address: entityAddress } : {}),
+        ...(sameAs.length ? { sameAs } : {}),
       },
     },
   });
@@ -254,9 +276,9 @@ export default async function AboutPage() {
             id="business-heading"
             className="font-display text-xl font-bold text-text"
           >
-            Business details
+            Apollo Group TV at a glance
           </h2>
-          <dl className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <dl className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
               {
                 icon: Building2,
@@ -264,6 +286,11 @@ export default async function AboutPage() {
                 v:
                   entityName ||
                   "Published once confirmed by the business owner.",
+              },
+              {
+                icon: BadgeCheck,
+                k: "Also known as",
+                v: "Apollo TV",
               },
               ...(entityAddress
                 ? [{ icon: MapPin, k: "Address", v: entityAddress }]
@@ -280,6 +307,28 @@ export default async function AboutPage() {
                   supportEmail ||
                   "Use the contact form or open a ticket from your dashboard.",
               },
+              {
+                icon: ShieldAlert,
+                k: "Your login details",
+                v: "Shown in My Account once your pack is active.",
+              },
+              ...(profiles.length
+                ? [
+                    {
+                      icon: MonitorSmartphone,
+                      k: "Official profiles",
+                      v: (
+                        <span className="flex flex-wrap gap-x-3 gap-y-1">
+                          {profiles.map((p) => (
+                            <a key={p.href} href={p.href} target="_blank" rel="noopener noreferrer me" className="text-accent hover:text-light-blue">
+                              {p.label}
+                            </a>
+                          ))}
+                        </span>
+                      ),
+                    },
+                  ]
+                : []),
             ].map((x) => (
               <div key={x.k} className={cn(cardClass, "flex gap-3 p-5")}>
                 <x.icon

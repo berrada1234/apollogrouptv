@@ -35,7 +35,7 @@ import { getPosts } from "@/lib/blog";
 import { getCustomerMethods } from "@/lib/checkout/methods";
 import { siteConfig } from "@/lib/site";
 import { formatDate, formatMoney } from "@/lib/utils";
-import { LOGO_URL, ORG_ID, SITE_ID, webPageNode } from "@/lib/schema";
+import { LOGO_URL, ORG_ID, SITE_ID, profileLinks, webPageNode } from "@/lib/schema";
 
 /*
  * The homepage, served at "/" (src/proxy.ts rewrites "/" to /home/index; /home/* itself answers 404).
@@ -57,7 +57,8 @@ export function generateStaticParams(): { variant: string }[] {
 const homeGuides = ["how-to-get-apollo-tv", "apollo-tv-downloader-code", "xtream-codes-login", "is-apollo-tv-down", "apollo-group-tv-netflix", "apollo-group-tv-roku"];
 
 // Chosen by the owner (2026-11-18). About 570px: keep it under 580px so search results show it whole.
-const homeTitle = "Apollo Group TV - Official Apollo App | Live TV, Sports & Movies";
+// Both brand names up front: people search "apollo group tv" and "apollo tv".
+const homeTitle = "Apollo Group TV (Apollo TV): Official Site for Live TV & Sports";
 
 /** The description quotes the cheapest monthly price from the live price list, so it never goes stale. */
 export async function generateMetadata({ params }: PageProps<"/home/[variant]">): Promise<Metadata> {
@@ -228,7 +229,7 @@ export default async function HomePage({ params }: PageProps<"/home/[variant]">)
     { k: "Not included", v: "Netflix and other streaming services. Their accounts and apps are separate." },
   ];
 
-  const sameAs = Object.values(settings.social).filter((u) => u && !/t\.me\/\+|t\.me\/joinchat|chat\.whatsapp\.com/.test(u));
+  const sameAs = profileLinks(settings.social);
   const orgJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
