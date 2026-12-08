@@ -8,6 +8,7 @@ import { db } from "@/lib/db";
 import { sendEmail } from "@/lib/email";
 import { notifyAdmins, notifyUser } from "@/lib/notify";
 import { generateReferralCode, REFERRAL_COOKIE } from "@/lib/referral";
+import { ATTRIBUTION_ACTION, ATTRIBUTION_COOKIE, classifyAttribution, parseAttributionCookie } from "@/lib/attribution";
 import { OTP_LENGTH, OTP_MINUTES } from "@/lib/otp";
 import { normalizePhone } from "@/lib/phone";
 import { siteConfig } from "@/lib/site";
@@ -155,7 +156,13 @@ export const auth = betterAuth({
         after: async (user, ctx) => {
           await assignReferralCode(user.id);
           await notifyNewAccount(user).catch((e) => console.error("[auth] signup notifications", e instanceof Error ? e.message : e));
-          const code = readCookie(ctx?.headers?.get("cookie"), REFERRAL_COOKIE);
+          // Where this customer first came from, for Admin → Funnel → "Sign-ups by source".
+          const cookieHeader = ctx?.headers?.get("cookie");
+          const source = classifyAttribution(parseAttributionCookie(readCookie(cookieHeader, ATTRIBUTION_COOKIE)));
+          await db.auditLog
+            .create({ data: { actorId: user.id, action: ATTRIBUTION_ACTION, targetType: "user", targetId: user.id, metadata: source } })
+            .catch((e) => console.error("[auth] attribution", e instanceof Error ? e.message : e));
+          const code = readCookie(cookieHeader, REFERRAL_COOKIE);
           if (!code) return;
           const referrer = await db.user.findUnique({ where: { referralCode: code }, select: { id: true } });
           if (referrer && referrer.id !== user.id) {

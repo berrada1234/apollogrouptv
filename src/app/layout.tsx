@@ -3,6 +3,7 @@ import { fontVariables } from "@/lib/fonts";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
 import { InlineCss } from "@/components/inline-css";
+import { AttributionCapture } from "@/components/attribution-capture";
 import { shareImage } from "@/lib/share-image";
 
 export const metadata: Metadata = {
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         {children}
+        <AttributionCapture />
       </body>
     </html>
   );

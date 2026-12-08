@@ -15,17 +15,51 @@ import { organizationRef, pageId } from "@/lib/schema";
 
 export const dynamic = "force-dynamic";
 
+type Settings = Awaited<ReturnType<typeof getSettings>>;
+
+/** Values articles can quote as {{token}}. The Downloader code lives in Admin → Settings → App platforms, so articles never go stale when it changes. */
+function blogTokens(settings: Settings, updated: string): Record<string, string> {
+  const copyItems = settings.apps.platforms.flatMap((p) => p.copyItems.split(/\r?\n/)).map((l) => l.split("|").map((x) => x.trim()));
+  const code = copyItems.find(([k]) => /downloader code/i.test(k))?.[1] || "";
+  return {
+    officialDomain: settings.legal.officialDomain || new URL(siteConfig.url).host,
+    downloaderCode: code || "shown in our Fire TV setup guide",
+    downloaderUrl: copyItems.find(([k]) => /full url/i.test(k))?.[1] || "the address shown in our Fire TV setup guide",
+    updatedMonth: new Date(`${updated}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" }),
+    /** Titles use the bare code, or drop it. */
+    titleCode: code,
+  };
+}
+
+/** Fills {{tokens}} in a title or description. A token with no value is dropped together with its leading space. */
+async function fillMeta(text: string, updated: string) {
+  if (!text.includes("{{")) return text;
+  let tokens: Record<string, string> = {};
+  try {
+    tokens = blogTokens(await getSettings(), updated);
+  } catch {
+    // Settings unavailable: drop the tokens rather than show braces.
+  }
+  return text
+    .replace(/ ?\{\{(\w+)\}\}/g, (m, k: string) => {
+      const v = tokens[k];
+      return v ? `${m.startsWith(" ") ? " " : ""}${v}` : "";
+    })
+    .trim();
+}
+
 export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): Promise<Metadata> {
   const post = getPost((await params).slug);
   if (!post) return { title: "Article not found", robots: { index: false } };
+  const [seoTitle, description] = await Promise.all([fillMeta(post.seoTitle, post.updated), fillMeta(post.description, post.updated)]);
   return {
-    title: { absolute: post.seoTitle },
-    description: post.description,
+    title: { absolute: seoTitle },
+    description,
     alternates: { canonical: `/blog/${post.slug}` },
     authors: [{ name: BLOG_AUTHOR }],
     openGraph: {
-      title: post.seoTitle,
-      description: post.description,
+      title: seoTitle,
+      description,
       url: `/blog/${post.slug}`,
       type: "article",
       publishedTime: post.date,
@@ -40,13 +74,7 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
 export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">) {
   const post = getPost((await params).slug);
   if (!post) notFound();
-  const settings = await getSettings();
-  const officialDomain = settings.legal.officialDomain || new URL(siteConfig.url).host;
-  // The Downloader code lives in Admin → Settings → App platforms, so articles never go stale when it changes.
-  const copyItems = settings.apps.platforms.flatMap((p) => p.copyItems.split(/\r?\n/)).map((l) => l.split("|").map((x) => x.trim()));
-  const downloaderCode = copyItems.find(([k]) => /downloader code/i.test(k))?.[1] || "shown in our Fire TV setup guide";
-  const downloaderUrl = copyItems.find(([k]) => /full url/i.test(k))?.[1] || "the address shown in our Fire TV setup guide";
-  const tokens = { officialDomain, downloaderCode, downloaderUrl };
+  const tokens = blogTokens(await getSettings(), post.updated);
   const url = `${siteConfig.url}/blog/${post.slug}`;
   const cover = `${url}/cover`;
 

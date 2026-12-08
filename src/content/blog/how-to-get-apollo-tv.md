@@ -76,7 +76,7 @@ Go to [create an account](/create-account), enter your name, email and a passwor
 
 ### Choose your pack
 
-Packs differ by length: the longer the pack, the lower the cost per month. Compare them on the [Plans page](/plans), which shows the current price, the length and the cost per month for each.
+Packs differ by length: the longer the pack, the lower the cost per month. Compare them on the [Plans page](/plans), which shows the current price, the length and the cost per month for each. [How much is Apollo TV?](/blog/apollo-tv-price) explains which length suits whom.
 
 Things to consider:
 

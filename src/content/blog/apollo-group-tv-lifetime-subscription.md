@@ -32,7 +32,7 @@ If you see "Apollo TV lifetime" on a website, in an ad or in a message, it isn't
 | Platinum Pack | 1 year |
 | **Diamond Pack** | **2 years** |
 
-Current prices for each pack are on the [plans page](/plans). Longer packs cost less per month, so the Diamond Pack is the closest thing to "set it and forget it" that the official service offers.
+Current prices for each pack are on the [plans page](/plans), and our [Apollo TV price guide](/blog/apollo-tv-price) works out the cost per month of each. Longer packs cost less per month, so the Diamond Pack is the closest thing to "set it and forget it" that the official service offers.
 
 ### Why the two-year pack is the closest to "lifetime"
 

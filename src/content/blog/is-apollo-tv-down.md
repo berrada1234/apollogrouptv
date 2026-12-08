@@ -1,7 +1,7 @@
 ---
 title: Is Apollo TV Down? How to Tell in Two Minutes, and What to Do Next
-seoTitle: Is Apollo TV Down? How to Check and What to Do Right Now
-description: Apollo TV not loading? Find out in two minutes whether it's a service issue or something at home, then follow the fix that matches what you find.
+seoTitle: Is Apollo TV Down Right Now? 3 Checks That Find the Cause in 2 Minutes
+description: Apollo TV not loading? Three quick checks tell you whether it's the service or your Wi-Fi, app or account, then point you to the fix that matches.
 keyword: is apollo tv down
 secondary: apollo tv not working today, apollo group tv outage, apollo tv not loading, apollo tv server down, check if iptv is down, apollo tv connection failed
 intent: Urgent troubleshooting
