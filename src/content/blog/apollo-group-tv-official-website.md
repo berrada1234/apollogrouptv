@@ -105,7 +105,7 @@ A real service has terms, a privacy policy and a refund policy that say somethin
 
 ### 7. Be wary of "apps" offered by a site you don't trust
 
-Fake sites sometimes offer their own app download or a Downloader code. Only install the Apollo TV app with the official code from our [setup guides](/guides), and keep it current using our guide to [updating Apollo TV on a Firestick](/blog/update-apollo-tv-firestick). An app from an untrusted source can be modified to collect your details.
+Fake sites sometimes offer their own app download or a Downloader code. If you're unsure whether "Apollo TV" and "Apollo Group TV" are the same, they are: [Apollo TV vs Apollo Group TV](/blog/apollo-tv-vs-apollo-group-tv) explains the two names. Only install the Apollo TV app with the official code from our [setup guides](/guides), and keep it current using our guide to [updating Apollo TV on a Firestick](/blog/update-apollo-tv-firestick). An app from an untrusted source can be modified to collect your details.
 
 ### 8. Start small and keep records
 

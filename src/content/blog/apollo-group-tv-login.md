@@ -30,7 +30,7 @@ This guide shows where each login is used, how to sign in step by step, and how 
 
 ### Account login: website and Apollo TV app
 
-Your account is where your plan, invoices and support tickets live. You sign in with it on {{officialDomain}}, and the same email and password sign you in to the Apollo TV app on Fire TV, Android, Windows and Mac. One account covers the devices in your household, up to the device limit included with your pack. Our article on [IPTV connection limits](/blog/iptv-connection-limit) explains what happens when you go over that limit.
+Your account is where your plan, invoices and support tickets live. You sign in with it on {{officialDomain}}, and the same email and password sign you in to the Apollo TV app on Fire TV, Android, Windows and Mac. Apollo TV is simply the app's name and the short name for the service, as [Apollo TV vs Apollo Group TV](/blog/apollo-tv-vs-apollo-group-tv) explains. One account covers the devices in your household, up to the device limit included with your pack. Our article on [IPTV connection limits](/blog/iptv-connection-limit) explains what happens when you go over that limit.
 
 ### Player login: third-party IPTV players
 

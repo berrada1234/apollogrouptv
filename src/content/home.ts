@@ -130,7 +130,7 @@ export const homeCopy = {
 export const homeFaq = [
   {
     q: "Is Apollo Group TV the same as Apollo TV?",
-    a: "Yes. Apollo TV is the short name for Apollo Group TV: one service, one account and one official website. The [official site guide](/blog/apollo-group-tv-official-website) shows how to tell it apart from lookalike sites.",
+    a: "Yes. Apollo TV is the short name for Apollo Group TV: one service, one account and one official website. [Apollo TV vs Apollo Group TV](/blog/apollo-tv-vs-apollo-group-tv) explains what each name refers to, and the [official site guide](/blog/apollo-group-tv-official-website) shows how to tell it apart from lookalike sites.",
   },
   {
     q: "Is Apollo Group TV an IPTV service?",
