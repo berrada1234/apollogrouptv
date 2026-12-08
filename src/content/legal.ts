@@ -147,7 +147,7 @@ export const privacyPolicy: LegalDoc = {
     {
       heading: "Changes and contact",
       paragraphs: [
-        "We'll post changes here and update the date at the top; significant changes are also announced in your dashboard. Questions about privacy: {{supportEmail}}, the [contact page](/contact), or {{entityName}}, {{entityAddress}}. How the service itself works is set out in our [Terms and Conditions](/terms-and-conditions).",
+        "We'll post changes here and update the date at the top; significant changes are also announced in your dashboard. Questions about privacy: {{supportEmail}} or the [contact page](/contact). How the service itself works is set out in our [Terms and Conditions](/terms-and-conditions).",
       ],
     },
   ],
@@ -256,7 +256,7 @@ export const termsAndConditions: LegalDoc = {
     {
       heading: "Changes and contact",
       paragraphs: [
-        "If we make material changes, we'll tell you in your dashboard before they take effect. How we handle personal data is explained in our [Privacy Policy](/privacy-policy). Questions: {{supportEmail}} or the [contact page](/contact). {{entityName}}, {{entityAddress}}.",
+        "If we make material changes, we'll tell you in your dashboard before they take effect. How we handle personal data is explained in our [Privacy Policy](/privacy-policy). Questions: {{supportEmail}} or the [contact page](/contact).",
       ],
     },
   ],
@@ -338,7 +338,7 @@ export const dmcaPolicy: LegalDoc = {
     {
       heading: "Where to send it",
       paragraphs: [
-        "Designated agent: {{dmcaAgentName}}. Email: {{dmcaAgentEmail}}. Postal address: {{dmcaAgentAddress}}.",
+        "Designated agent: {{dmcaAgentName}}. Email: {{dmcaAgentEmail}}.",
       ],
     },
     {
