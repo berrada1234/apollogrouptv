@@ -13,7 +13,7 @@ import { shareImage } from "@/lib/share-image";
 export const dynamic = "force-dynamic";
 
 const title =
-  "Apollo Group TV Payment Methods: Bitcoin, Cash App, Zelle & More";
+  "Apollo Group TV Payment Methods: Bitcoin, Cash App, Venmo & More";
 const description =
   "How to pay for an Apollo Group TV pack: the payment methods we accept, how each one works, and when your pack activates.";
 
