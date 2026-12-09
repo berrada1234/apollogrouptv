@@ -38,7 +38,7 @@ export function AssistantWidget({ whatsapp }: { whatsapp: string }) {
         aria-expanded={open}
         aria-controls="assistant-panel"
         aria-label={open ? "Close the assistant" : "Ask Apollo a question"}
-        className="group fixed bottom-5 right-5 z-50 rounded-full p-[2px] shadow-[0_14px_40px_-10px_rgb(70_224_255/0.7)] transition-transform hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+        className="group fixed bottom-[calc(1.25rem+var(--chat-lift,0px))] right-5 z-50 rounded-full p-[2px] shadow-[0_14px_40px_-10px_rgb(70_224_255/0.7)] transition-transform hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
       >
         <span className="assistant-ring absolute inset-0 rounded-full" aria-hidden />
         <span className="relative grid h-14 w-14 place-items-center rounded-full bg-[#070b1f]">

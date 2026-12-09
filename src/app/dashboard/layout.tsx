@@ -5,6 +5,7 @@ import { Gift, Heart } from "lucide-react";
 import { db } from "@/lib/db";
 import { getSettings } from "@/lib/settings";
 import { requireUser } from "@/lib/session";
+import { SupportChat } from "@/components/support-chat";
 
 export const dynamic = "force-dynamic";
 
@@ -72,6 +73,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
       sidebarFooter={sidebarFooter}
     >
       {children}
+      <SupportChat lift />
     </AppShell>
   );
 }

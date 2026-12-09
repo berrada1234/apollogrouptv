@@ -177,7 +177,7 @@ export default function AssistantPanel({ open, onClose, whatsapp }: { open: bool
       className={cn(
         // Kept mounted while closed so the conversation survives; the open animation replays each time it's shown.
         open ? "flex" : "hidden",
-        "assistant-panel fixed inset-x-2 bottom-[5.75rem] top-[max(4.5rem,env(safe-area-inset-top))] z-50 flex-col overflow-hidden rounded-[22px] border border-white/10 bg-[#0a0f26]/[0.97] shadow-[0_30px_80px_-20px_rgb(0_0_0/0.8),0_0_0_1px_rgb(70_224_255/0.06)] backdrop-blur-xl sm:inset-x-auto sm:right-5 sm:top-auto sm:h-[min(40rem,calc(100dvh-8rem))] sm:w-[25rem]",
+        "assistant-panel fixed inset-x-2 bottom-[calc(5.75rem+var(--chat-lift,0px))] top-[max(4.5rem,env(safe-area-inset-top))] z-50 flex-col overflow-hidden rounded-[22px] border border-white/10 bg-[#0a0f26]/[0.97] shadow-[0_30px_80px_-20px_rgb(0_0_0/0.8),0_0_0_1px_rgb(70_224_255/0.06)] backdrop-blur-xl sm:inset-x-auto sm:right-5 sm:top-auto sm:h-[min(40rem,calc(100dvh-8rem))] sm:w-[25rem]",
       )}
     >
       {/* A faint spectrum light along the top edge ties the panel to the launcher. */}

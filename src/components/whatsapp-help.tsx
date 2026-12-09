@@ -27,7 +27,7 @@ export function WhatsAppHelp({ whatsapp }: { whatsapp: string }) {
   }, [open]);
 
   return (
-    <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
+    <div className="fixed bottom-[calc(1.25rem+var(--chat-lift,0px))] right-5 z-50 flex flex-col items-end gap-3">
       {open ? (
         <section
           role="dialog"
