@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { PageHeader } from "@/components/page-header";
-import { Greeting } from "@/components/dashboard/greeting";
 import { OverviewContent } from "@/components/dashboard/overview";
+import { WelcomeCard } from "@/components/dashboard/welcome-card";
 import { db } from "@/lib/db";
 import { requireUser } from "@/lib/session";
 
@@ -15,7 +14,7 @@ export default async function DashboardPage() {
   const firstName = user.name.split(" ")[0];
   return (
     <>
-      <PageHeader title={<Greeting firstName={firstName} />} description="Here's an overview of your account." />
+      <WelcomeCard firstName={firstName} emailVerified={user.emailVerified} />
       <OverviewContent user={user} />
     </>
   );
