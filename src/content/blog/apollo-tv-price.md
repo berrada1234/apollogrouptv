@@ -100,7 +100,7 @@ The pack price is what you pay us. When you send Bitcoin, the network adds a sma
 
 ## Is Apollo TV worth the price?
 
-That depends on what you're paying for now. Multiply your current monthly TV bill by 12 and compare it with the Platinum pack's $149.99 for a year. Our comparison of [IPTV vs cable](/blog/iptv-vs-cable) and the [Apollo Group TV vs YouTube TV](/apollo-group-tv-vs-youtube-tv) page set out the differences side by side.
+That depends on what you're paying for now. Multiply your current monthly TV bill by 12 and compare it with the Platinum pack's $149.99 for a year. Our comparison of [IPTV vs cable](/blog/iptv-vs-cable) and the [Apollo Group TV vs YouTube TV](/apollo-group-tv-vs-youtube-tv) page set out the differences side by side. If you're weighing another IPTV service, our [Xtreme HD IPTV vs Apollo TV](/blog/xtreme-hd-iptv-vs-apollo-tv) comparison shows how prices change once you count every screen in your home.
 
 Two things decide whether it will be worth it for you:
 

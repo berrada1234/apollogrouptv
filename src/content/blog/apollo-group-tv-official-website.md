@@ -143,6 +143,8 @@ That's why lookalikes often:
 
 Because the address changes, the most reliable defence isn't a list of bad sites. It's knowing the one good address and always going there directly.
 
+The same pattern affects other IPTV names. When we compared [Xtreme HD IPTV vs Apollo TV](/blog/xtreme-hd-iptv-vs-apollo-tv), we found five websites selling under that name with five different price lists.
+
 ## Protect your account on the real site
 
 Being on the right website is the first step. Keeping your account secure is the second.
