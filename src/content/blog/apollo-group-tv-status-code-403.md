@@ -129,6 +129,7 @@ That lets us check your account directly instead of asking you to repeat steps.
 | 404 Not Found | Nothing exists at that address | App version, then the [404 guide](/blog/apollo-group-tv-status-code-404) |
 | 429 Too Many Requests | Too many requests in a short time | Wait a few minutes, avoid fast channel flicking |
 | 5xx | A problem on the server side | Wait and check whether the service is down |
+| Connection timeout | No answer arrived in time | Wi-Fi, router and VPN, see the [connection timeout guide](/blog/apollo-group-tv-connection-timeout) |
 
 If you see a code that isn't in this table, the [troubleshooting guide](/guides/troubleshooting) covers more sign-in and playback errors.
 

@@ -147,6 +147,7 @@ If no channel plays on any device, your subscription is active and your internet
 |---|---|---|
 | Endless loading spinner | Slow or unstable connection, or a full device | Restart device and router, clear cache |
 | "Connection failed" or "Server not found" | Internet problem, or wrong server address in a player | Test another app; check the server URL in My Account |
+| "Connection timeout" or "timed out" | No answer reached the app in time: Wi-Fi, router, VPN or a filtered network | See our guide to [fixing a connection timeout](/blog/apollo-group-tv-connection-timeout) |
 | "Invalid username or password" | Wrong or outdated login details | Copy the details again from My Account |
 | "Maximum connections reached" | Too many devices playing at once | Close the app on other devices |
 | One channel won't play | A problem with that channel | Try again later, then report it |
