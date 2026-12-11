@@ -36,6 +36,10 @@ const socialFields = [
   { key: "tumblr", label: "Tumblr", placeholder: "https://www.tumblr.com/yourname" },
   { key: "telegram", label: "Telegram", placeholder: "https://t.me/yourchannel" },
   { key: "whatsapp", label: "WhatsApp channel", placeholder: "https://whatsapp.com/channel/..." },
+  { key: "mastodon", label: "Mastodon", placeholder: "https://mastodon.social/@yourname" },
+  { key: "crunchbase", label: "Crunchbase", placeholder: "https://www.crunchbase.com/organization/yourcompany" },
+  { key: "trustpilot", label: "Trustpilot", placeholder: "https://www.trustpilot.com/review/yourdomain" },
+  { key: "sitejabber", label: "Sitejabber", placeholder: "https://www.sitejabber.com/reviews/yourdomain" },
 ] as const;
 
 export default async function SettingsPage() {

@@ -6,7 +6,7 @@ import { defaultSettings, getSettings, type Settings } from "@/lib/settings";
 import { footerNav, siteConfig } from "@/lib/site";
 
 /* Brand glyphs for the social links (lucide no longer ships brand icons). 24×24, filled. */
-const socialIcons: Record<keyof Settings["social"], { label: string; path: React.ReactNode }> = {
+const socialIcons: Partial<Record<keyof Settings["social"], { label: string; path: React.ReactNode }>> = {
   x: { label: "X", path: <path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z" /> },
   facebook: { label: "Facebook", path: <path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2c-.3-.1-1.4-.2-2.6-.2C11.8 2 10 3.6 10 6.5v2H7.2v3.7H10V22h4v-9.8h3l.4-3.7H14Z" /> },
   instagram: {
@@ -53,6 +53,12 @@ const socialIcons: Record<keyof Settings["social"], { label: string; path: React
     label: "WhatsApp",
     path: (
       <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z" />
+    ),
+  },
+  mastodon: {
+    label: "Mastodon",
+    path: (
+      <path d="M21.3 7.9c0-4.3-2.8-5.6-2.8-5.6C17.1 1.7 14.6 1.4 12 1.4h-.1c-2.6 0-5.1.3-6.5.9 0 0-2.8 1.3-2.8 5.6 0 1-.1 2.2 0 3.4.1 4.3.8 8.5 4.7 9.5 1.8.5 3.4.6 4.6.5 2.3-.1 3.6-.8 3.6-.8l-.1-1.7s-1.6.5-3.4.5c-1.8-.1-3.7-.2-4-2.4v-.6s1.8.4 4 .5c1.4.1 2.6-.1 4-.2 2.5-.3 4.7-1.9 5-3.3.4-2.2.4-5.4.4-5.4Zm-3.4 5.6h-2.1V8.4c0-1.1-.5-1.6-1.4-1.6-1 0-1.5.6-1.5 1.9v2.8h-2.1V8.7c0-1.3-.5-1.9-1.5-1.9-.9 0-1.4.5-1.4 1.6v5.1H5.8V8.3c0-1.1.3-1.9.8-2.5.6-.6 1.3-.9 2.2-.9 1.1 0 1.9.4 2.4 1.2l.5.9.5-.9c.5-.8 1.3-1.2 2.4-1.2.9 0 1.7.3 2.2.9.6.6.8 1.4.8 2.5v5.2Z" />
     ),
   },
   telegram: { label: "Telegram", path: <path d="M21.9 4.3 18.7 19.5c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9-8.2c.4-.4-.1-.6-.6-.2L6.3 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4Z" /> },
@@ -144,11 +150,11 @@ export async function SiteFooter() {
                       href={social[k]}
                       target="_blank"
                       rel="me noopener noreferrer"
-                      aria-label={`${siteConfig.name} on ${socialIcons[k].label}`}
+                      aria-label={`${siteConfig.name} on ${socialIcons[k]!.label}`}
                       className="grid h-10 w-10 place-items-center rounded-full border border-border-strong bg-white/[0.03] text-muted transition-[color,border-color,transform] duration-200 hover:-translate-y-0.5 hover:border-accent/50 hover:text-text"
                     >
                       <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden>
-                        {socialIcons[k].path}
+                        {socialIcons[k]!.path}
                       </svg>
                     </a>
                   </li>

@@ -33,6 +33,11 @@ export const settingsSchemas = {
     tumblr: url.default(""),
     // A WhatsApp channel or community link (chat buttons use the WhatsApp number in General).
     whatsapp: url.default(""),
+    // Listing and review profiles: Organization.sameAs only (Mastodon also gets a footer icon with rel="me").
+    mastodon: url.default(""),
+    crunchbase: url.default(""),
+    trustpilot: url.default(""),
+    sitejabber: url.default(""),
   }),
   seo: z.object({
     defaultTitle: z.string().trim().min(5).max(70),
@@ -138,7 +143,7 @@ export const defaultSettings: Settings = {
     whatsapp: DEFAULT_WHATSAPP,
     address: "",
   },
-  social: { x: "", facebook: "", instagram: "", youtube: "", telegram: "", tiktok: "", pinterest: "", linkedin: "", reddit: "", quora: "", tumblr: "", whatsapp: "" },
+  social: { x: "", facebook: "", instagram: "", youtube: "", telegram: "", tiktok: "", pinterest: "", linkedin: "", reddit: "", quora: "", tumblr: "", whatsapp: "", mastodon: "", crunchbase: "", trustpilot: "", sitejabber: "" },
   seo: {
     defaultTitle: "Apollo Group TV — Digital Entertainment Platform",
     defaultDescription:

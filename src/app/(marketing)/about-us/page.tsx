@@ -56,6 +56,10 @@ const PROFILE_LABELS = {
   reddit: "Reddit",
   quora: "Quora",
   tumblr: "Tumblr",
+  mastodon: "Mastodon",
+  crunchbase: "Crunchbase",
+  trustpilot: "Trustpilot",
+  sitejabber: "Sitejabber",
 } as const;
 
 const practices = [
